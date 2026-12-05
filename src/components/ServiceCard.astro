@@ -6,9 +6,11 @@ import { image } from '../data/images';
 // compact: name and link only, for pages where the full description would repeat text from the hubs.
 interface Props { service: Service; base?: string; compact?: boolean }
 const { service, base = '/services/', compact = false } = Astro.props;
+// A base ending in '#' links to a section of one page (the plumbing services all live on /plumbing/).
+const href = base.endsWith('#') ? `${base}${service.slug}` : `${base}${service.slug}/`;
 const photo = image(`${service.slug}-card`);
 ---
-<a class="card" href={`${base}${service.slug}/`}>
+<a class="card" href={href}>
   <div class={photo ? 'card-media' : 'card-media placeholder'}>
     {photo ? (
       <img src={photo} alt={`${service.name} technician at work in a Bargersville home`} width="640" height="400" loading="lazy" decoding="async" />

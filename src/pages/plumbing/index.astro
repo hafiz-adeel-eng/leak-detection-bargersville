@@ -6,13 +6,18 @@ import Faq from '../../components/Faq.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { site, areas, services } from '../../data/site';
 import { plumbing } from '../../data/plumbing';
+import { md } from '../../data/md';
 
+// The five plumbing services and the Greenwood and Franklin plumber pages were merged into this page in
+// December 2026 (their URLs 301 here): seven short pages with ~25% shared text became one complete page.
 const faqs = [
-  { q: 'What plumbing services do you offer?', a: 'Water heater repair and replacement, drain cleaning, sewer line repair, burst and frozen pipe repair, and help with plumbing emergencies — alongside our leak detection services.' },
+  { q: 'What plumbing services do you offer?', a: 'Water heater repair and replacement, drain cleaning, sewer line repair, burst and frozen pipe repair, and help with plumbing emergencies, alongside our leak detection services.' },
   { q: 'Do you find the leak and fix it?', a: 'Yes. We pinpoint the problem, and our plumbing partner makes the repair, so the opening is small and in the right place. If you already have a plumber, we can hand them the marked spot instead.' },
-  { q: 'Which areas do you serve?', a: `We’re based in ${site.city} and serve ${areas.map((a) => a.name).join(', ')}.` },
+  ...plumbing.map((p) => p.faqs[0]),
+  { q: 'Do you work in Greenwood and Franklin?', a: `Yes. We serve ${areas.map((a) => a.name).join(', ')}.` },
   { q: 'How do I get a quote?', a: 'Call and describe what’s happening. Every home is different, so we’ll ask a few questions and tell you what to expect.' },
 ];
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const hub = {
   '@type': 'Service',
   name: 'Plumbing repair',
@@ -22,7 +27,7 @@ const hub = {
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Plumbing services',
-    itemListElement: plumbing.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.name, url: `${site.url}/plumbing/${p.slug}/` } })),
+    itemListElement: plumbing.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.name, url: `${site.url}/plumbing/#${p.slug}` } })),
   },
 };
 import PageImage from '../../components/PageImage.astro';
@@ -51,9 +56,25 @@ import PageImage from '../../components/PageImage.astro';
       <div class="section-head">
         <span class="eyebrow">Plumbing services</span>
         <h2>What we fix</h2>
-        <p>Pick the problem you’re dealing with to see the signs, the causes and what to do before we arrive.</p>
+        <p>The signs, the usual causes and what to do before help arrives, for each kind of plumbing problem.</p>
       </div>
-      <div class="cards">{plumbing.map((p) => <ServiceCard service={p} base="/plumbing/" />)}</div>
+      <nav class="plumb-jump" aria-label="Plumbing services on this page">
+        {plumbing.map((p) => <a href={`#${p.slug}`}><Icon name={p.icon} />{p.name}</a>)}
+      </nav>
+      <div class="prose plumb-list">
+        {plumbing.map((p) => (
+          <section class="plumb-item" id={p.slug}>
+            <h2>{p.name}</h2>
+            <p set:html={md(p.answer.replace(/^[^.?!]*\bin Bargersville\b[^.?!]*[.?!]\s+/, '').replace(/^Start here\.\s+/, ''))} />
+            {p.whatIs.paras?.map((t) => <p set:html={md(t)} />)}
+            <h3>Signs</h3>
+            <ul class="list">{p.signs.map((t) => <li><Icon name="check" /><span set:html={md(t)} /></li>)}</ul>
+            <h3>Before help arrives</h3>
+            <ul class="list">{p.beforeYouCall.map((t) => <li><Icon name="check" /><span set:html={md(t)} /></li>)}</ul>
+            <p class="small">{p.costNote}</p>
+          </section>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -69,11 +90,9 @@ import PageImage from '../../components/PageImage.astro';
         <span class="ico"><Icon name="pin" /></span>
         <h2>Plumbing in Bargersville and Johnson County</h2>
         <p>Based in {site.city}, serving {areas.map((a) => a.name).join(', ')}.</p>
-        <ul class="list">
-          <li><Icon name="check" /><span><a href="/plumber-greenwood-in/">Plumber in Greenwood, IN</a></span></li>
-          <li><Icon name="check" /><span><a href="/plumber-franklin-in/">Plumber in Franklin, IN</a></span></li>
-          <li><Icon name="check" /><span><a href="/service-area/">Full service area</a></span></li>
-        </ul>
+        <p><b>Greenwood</b> is the largest city in Johnson County, with everything from homes around Old Town to newer subdivisions. Whatever the age of the house, the most expensive plumbing jobs are the hidden ones: under a slab, inside a wall or in a buried line.</p>
+        <p><b>Franklin</b>, the county seat, has many older homes around downtown, where aging supply and sewer lines are common, and newer slab homes further out.</p>
+        <p><a href="/service-area/">Full service area</a></p>
       </div>
     </div>
   </section>
@@ -94,3 +113,14 @@ import PageImage from '../../components/PageImage.astro';
 
   <CtaBand title="Plumbing problem in Johnson County?" />
 </Base>
+
+<style>
+  .plumb-jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; }
+  .plumb-jump a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; text-decoration: none; color: var(--text); background: var(--surface); }
+  .plumb-jump a:hover { color: var(--aqua); }
+  .plumb-jump :global(svg) { width: 18px; height: 18px; }
+  .plumb-list { display: grid; gap: 40px; max-width: 820px; }
+  .plumb-item { scroll-margin-top: 90px; }
+  .plumb-item h2 { margin-bottom: 10px; }
+  .plumb-item h3 { margin: 18px 0 8px; font-size: 18px; }
+</style>

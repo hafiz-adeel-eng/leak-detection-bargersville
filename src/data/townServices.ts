@@ -387,7 +387,7 @@ const greenwoodPages: TownServicePage[] = [
       { q: 'What is trenchless water line replacement?', a: 'The new line is pulled or bored underground between two small pits instead of digging a trench, so driveways, sidewalks and landscaping are left in place.' },
       { q: 'How deep should a water line be in Greenwood?', a: 'Below the frost line, which is about 30 to 36 inches in central Indiana. Lines that are shallower are more likely to freeze and crack in a hard winter.' },
     ],
-    guides: ['water-line-replacement-cost-indiana', 'how-to-find-an-underground-water-leak', 'water-leak-under-driveway', 'galvanized-pipe-replacement'],
+    guides: ['water-line-replacement-cost-indiana', 'how-to-find-an-underground-water-leak', 'water-leak-under-driveway', 'whole-house-repipe-cost'],
   },
 
   // ───────────────────────────── Hidden leak detection ─────────────────────────────
@@ -529,8 +529,8 @@ const greenwoodPages: TownServicePage[] = [
           rows: [
             ['One leak from a freeze or a damaged fitting', 'Repair the section'],
             ['A second pinhole on the same copper run', 'Replace that run'],
-            ['Polybutylene (gray plastic) supply lines', 'Plan to replace; see [polybutylene pipe replacement](/guides/polybutylene-pipe-replacement/)'],
-            ['Galvanized steel with low pressure and rust', 'Plan to replace; see [galvanized pipe replacement](/guides/galvanized-pipe-replacement/)'],
+            ['Polybutylene (gray plastic) supply lines', 'Plan to replace; see [polybutylene pipe replacement](/guides/whole-house-repipe-cost/#polybutylene-pipe-identify-it-insurance-and-home-sales)'],
+            ['Galvanized steel with low pressure and rust', 'Plan to replace; see [galvanized pipe replacement](/guides/whole-house-repipe-cost/#galvanized-steel-pipe-identify-it-and-the-lead-question)'],
             ['Leaks in several rooms within a year', 'Talk about a repipe; see [whole-house repipe cost](/guides/whole-house-repipe-cost/)'],
           ],
         },
@@ -544,7 +544,7 @@ const greenwoodPages: TownServicePage[] = [
           'If you have a water softener, keep it working; hard water speeds up wear in copper.',
           'Consider a smart leak detector or automatic shutoff near the water heater and washer. See [smart water leak detectors](/guides/smart-water-leak-detectors/).',
         ],
-        after: ['Need more plumbing work while we’re there? See our [plumber in Greenwood](/plumber-greenwood-in/) page.'],
+        after: ['Need more plumbing work while we’re there? See our [plumbing services](/plumbing/) page.'],
       },
     ],
     faqs: [
@@ -720,6 +720,63 @@ const greenwoodPages: TownServicePage[] = [
   },
 ];
 
-export const townServicePages: TownServicePage[] = [...greenwoodPages, ...franklinPages, ...centerGrovePages];
+// Published town pages: one slab page and one water line page per town, each covering finding AND repairing
+// the leak. Searchers combine the two ("slab leak detection and repair"), and separate detection, repair, pool,
+// sprinkler, hidden-leak and pipe-repair pages per town split one intent over many thin URLs, so in December 2026
+// the set went from 24 pages to 6. The repair pages' sections are merged into the matching detection page below;
+// the other pages are kept here only as writing to draw on and are not published (their URLs 301 to the town page).
+const written = [...greenwoodPages, ...franklinPages, ...centerGrovePages];
+
+const MERGE: Record<string, string> = {
+  'slab-leak-detection': 'slab-leak-repair',
+  'water-line-leak-detection': 'water-line-repair',
+};
+
+const publishedUrl = (town: string, slug: string) => {
+  if (slug in MERGE) return `/service-area/${town}/${slug}/`;
+  const into = Object.keys(MERGE).find((k) => MERGE[k] === slug);
+  return into ? `/service-area/${town}/${into}/` : `/service-area/${town}/`;
+};
+
+// Point links at the URL that still exists; a link that would point at the page itself becomes plain text.
+const relink = (text: string, self: string) =>
+  text
+    .replace(/\[([^\]]+)\]\(\/service-area\/([a-z-]+)\/([a-z-]+)\/\)/g, (_m, label, town, slug) => {
+      const to = publishedUrl(town, slug);
+      return to === self ? label : `[${label}](${to})`;
+    });
+
+const relinkBlock = (b: TownBlock, self: string): TownBlock => ({
+  ...b,
+  paras: b.paras?.map((t) => relink(t, self)),
+  list: b.list?.map((t) => relink(t, self)),
+  after: b.after?.map((t) => relink(t, self)),
+  callout: b.callout ? relink(b.callout, self) : undefined,
+  steps: b.steps?.map((x) => ({ t: x.t, d: relink(x.d, self) })),
+  cards: b.cards?.map((x) => ({ t: x.t, d: relink(x.d, self) })),
+  table: b.table ? { head: b.table.head, rows: b.table.rows.map((r) => r.map((c) => relink(c, self))) } : undefined,
+});
+
+function merge(d: TownServicePage, r: TownServicePage): TownServicePage {
+  const self = townServiceUrl(d);
+  const topic = d.slug === 'slab-leak-detection' ? 'Slab Leak' : 'Water Line Leak';
+  const seenQ = new Set<string>();
+  const faqs = [...d.faqs, ...r.faqs].filter((f) => (seenQ.has(f.q) ? false : (seenQ.add(f.q), true)));
+  const guides = [...new Set([...d.guides, ...r.guides])];
+  return {
+    ...d,
+    title: `${topic} Detection in ${d.townName}, IN | Find & Repair`,
+    answer: relink(d.answer, self),
+    secondaryKeywords: [...new Set([...d.secondaryKeywords, r.primaryKeyword, ...r.secondaryKeywords])],
+    blocks: [...d.blocks, ...r.blocks].map((b) => relinkBlock(b, self)),
+    faqs: faqs.map((f) => ({ q: f.q, a: relink(f.a, self) })),
+    guides,
+    updated: '2026-12-05',
+  };
+}
+
+export const townServicePages: TownServicePage[] = written
+  .filter((p) => p.slug in MERGE)
+  .map((d) => merge(d, written.find((r) => r.town === d.town && r.slug === MERGE[d.slug])!));
 
 export const townPages = (town: string) => townServicePages.filter((p) => p.town === town);

@@ -155,7 +155,7 @@ export const locations: Location[] = [
       { service: 'thermal-imaging-inspection', text: 'Moisture mapping with a photo report for an insurance claim or before buying an older home.' },
       { service: 'slab-leak-detection', text: 'Warm spots or running water sounds under the floor in slab-built homes.' },
     ],
-    guides: ['galvanized-pipe-replacement', 'whole-house-repipe-cost', 'sump-pump-running-constantly', 'water-line-replacement-cost-indiana', 'burst-pipe-insurance-claim-indiana', 'how-to-find-a-leak-in-a-wall', 'water-in-basement-or-crawl-space', 'water-leaking-from-ceiling', 'how-to-find-an-underground-water-leak', 'frozen-pipe-leaks'],
+    guides: ['whole-house-repipe-cost', 'sump-pump-running-constantly', 'water-line-replacement-cost-indiana', 'burst-pipe-insurance-claim-indiana', 'how-to-find-a-leak-in-a-wall', 'water-in-basement-or-crawl-space', 'water-leaking-from-ceiling', 'how-to-find-an-underground-water-leak', 'frozen-pipe-leaks'],
     nearby: ['whiteland', 'greenwood', 'nineveh', 'bargersville', 'trafalgar'],
     faqs: [
       { q: 'Do you provide leak detection in Franklin, Indiana?', a: 'Yes. We serve all of Franklin (ZIP 46131) and the surrounding area from Bargersville. We find hidden leaks in walls and floors, slab leaks, buried water line leaks, pool and spa leaks and sprinkler leaks.' },
@@ -222,7 +222,7 @@ export const locations: Location[] = [
       { service: 'slab-leak-detection', text: 'Warm floors or a meter that keeps turning with everything off.' },
       { service: 'underground-water-leak-detection', text: 'A soggy strip between the meter and the house, often on plastic lines that need tracer gas.' },
     ],
-    guides: ['polybutylene-pipe-replacement', 'outside-spigot-leaking', 'refrigerator-water-line-leak', 'water-leak-under-driveway', 'how-to-find-a-sprinkler-leak', 'how-to-find-a-pool-leak', 'how-to-find-a-slab-leak', 'water-heater-leaking', 'smart-water-leak-detectors'],
+    guides: ['whole-house-repipe-cost', 'outside-spigot-leaking', 'refrigerator-water-line-leak', 'water-leak-under-driveway', 'how-to-find-a-sprinkler-leak', 'how-to-find-a-pool-leak', 'how-to-find-a-slab-leak', 'water-heater-leaking', 'smart-water-leak-detectors'],
     nearby: ['bargersville', 'greenwood', 'southport', 'whiteland', 'trafalgar'],
     faqs: [
       { q: 'Do you serve Center Grove and White River Township?', a: 'Yes. Center Grove is right next to our base in Bargersville. We serve homes throughout White River Township, including Greenwood 46142 and 46143 and Bargersville 46106 addresses.' },
@@ -289,7 +289,7 @@ export const locations: Location[] = [
       { service: 'hidden-water-leak-detection', text: 'Stains, soft drywall or water showing up in a ceiling under a bathroom.' },
       { service: 'thermal-imaging-inspection', text: 'A moisture map and photo report for an insurance claim.' },
     ],
-    guides: ['polybutylene-pipe-replacement', 'burst-pipe-what-to-do', 'toilet-leaking-at-base', 'water-bill-leak-adjustment-indiana', 'why-is-my-water-bill-so-high', 'how-to-find-a-water-leak-in-your-house', 'how-to-find-a-slab-leak', 'water-running-sound-in-pipes', 'water-leak-emergency-what-to-do'],
+    guides: ['whole-house-repipe-cost', 'burst-pipe-what-to-do', 'toilet-leaking-at-base', 'water-bill-leak-adjustment-indiana', 'why-is-my-water-bill-so-high', 'how-to-find-a-water-leak-in-your-house', 'how-to-find-a-slab-leak', 'water-running-sound-in-pipes', 'water-leak-emergency-what-to-do'],
     nearby: ['greenwood', 'franklin', 'southport', 'center-grove', 'bargersville'],
     faqs: [
       { q: 'Do you offer leak detection in Whiteland and New Whiteland?', a: 'Yes. We serve both towns and the rest of ZIP code 46184 from our base in Bargersville, including slab leaks, buried water line leaks, hidden leaks in walls and floors, pools and sprinklers.' },
@@ -519,7 +519,7 @@ export const locations: Location[] = [
     homes: {
       h2: 'Mid-century homes and their leaks',
       paras: [
-        'Many south-side homes are **slab-on-grade** ranches or have **crawl spaces**, with supply lines under the floor. Older copper can develop **pinhole leaks**, and galvanized lines corrode from the inside. See [pinhole leaks in copper pipes](/guides/pinhole-leaks-copper-pipes/) and [galvanized pipe replacement](/guides/galvanized-pipe-replacement/).',
+        'Many south-side homes are **slab-on-grade** ranches or have **crawl spaces**, with supply lines under the floor. Older copper can develop **pinhole leaks**, and galvanized lines corrode from the inside. See [pinhole leaks in copper pipes](/guides/pinhole-leaks-copper-pipes/) and [galvanized pipe replacement](/guides/whole-house-repipe-cost/#galvanized-steel-pipe-identify-it-and-the-lead-question).',
         'A leak in the **buried service line** often shows up as low pressure or a wet strip of lawn. With older lines, the question is often repair or replace; see [water line replacement cost](/guides/water-line-replacement-cost-indiana/).',
       ],
     },
@@ -543,7 +543,7 @@ export const locations: Location[] = [
       { service: 'hidden-water-leak-detection', text: 'Stains, soft drywall or a ceiling leak under a bathroom.' },
       { service: 'thermal-imaging-inspection', text: 'Moisture mapping and a photo report for insurance.' },
     ],
-    guides: ['pinhole-leaks-copper-pipes', 'slab-leak-repair-cost', 'galvanized-pipe-replacement', 'water-line-replacement-cost-indiana', 'water-leaking-from-ceiling'],
+    guides: ['pinhole-leaks-copper-pipes', 'slab-leak-repair-cost', 'whole-house-repipe-cost', 'water-line-replacement-cost-indiana', 'water-leaking-from-ceiling'],
     nearby: ['greenwood', 'center-grove', 'whiteland', 'bargersville'],
     faqs: [
       { q: 'Do you serve Southport and Perry Township?', a: 'Yes. We serve Southport and Perry Township on Indianapolis’ south side, including ZIP codes 46227, 46237 and 46217, just north of our Johnson County service area.' },
@@ -558,4 +558,10 @@ export const locations: Location[] = [
   },
 ];
 
-export const locationUrl = (slug: string) => (slug === 'bargersville' ? '/' : `/service-area/${slug}/`);
+// Towns with almost no search demand of their own are sections of /service-area/ instead of separate pages
+// (December 2026; their old URLs 301 to the hub). Their data above still writes that section.
+export const hubOnly = new Set(['trafalgar', 'morgantown', 'nineveh', 'southport']);
+export const townPageLocations = locations.filter((l) => !hubOnly.has(l.slug));
+
+export const locationUrl = (slug: string) =>
+  slug === 'bargersville' ? '/' : hubOnly.has(slug) ? `/service-area/#${slug}` : `/service-area/${slug}/`;

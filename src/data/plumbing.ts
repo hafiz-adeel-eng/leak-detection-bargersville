@@ -80,7 +80,7 @@ export const plumbing: Service[] = [
       h2: 'One clog or a main line problem?',
       paras: [
         'If **one fixture** is slow, the clog is usually in that fixture’s drain. If **several fixtures** back up at once — especially the lowest ones, like a basement floor drain or a tub when a toilet is flushed — the problem is likely in the **main line**.',
-        'Main line clogs need attention quickly, because wastewater has nowhere to go. See [sewer line repair](/plumbing/sewer-line-repair/) if the line itself is damaged.',
+        'Main line clogs need attention quickly, because wastewater has nowhere to go. See [sewer line repair](#sewer-line-repair) if the line itself is damaged.',
       ],
     },
     signs: [

@@ -154,9 +154,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
           <div>
             <p class="footer-h">Plumbing</p>
             <ul>
-              {plumbing.map((p) => <li><a href={`/plumbing/${p.slug}/`}>{p.name}</a></li>)}
-              <li><a href="/plumber-greenwood-in/">Plumber in Greenwood</a></li>
-              <li><a href="/plumber-franklin-in/">Plumber in Franklin</a></li>
+              {plumbing.map((p) => <li><a href={`/plumbing/#${p.slug}`}>{p.name}</a></li>)}
             </ul>
             <p class="footer-h" style="margin-top:20px">Service areas</p>
             <ul>{areas.map((a) => <li><a href={locationUrl(a.slug)}>Leak detection {a.name}</a></li>)}</ul>

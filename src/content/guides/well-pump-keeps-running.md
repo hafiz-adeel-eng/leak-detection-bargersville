@@ -102,4 +102,4 @@ The Indiana Department of Natural Resources keeps public well records that may s
 
 Indiana's Department of Natural Resources keeps a public database of water well records, which can show your well's depth and construction ([IDNR water well record database](https://www.in.gov/dnr/water/ground-water-wells/water-well-record-database/)). That helps whoever works on your system.
 
-We find leaks on well systems around [Trafalgar](/service-area/trafalgar/), Bargersville and southern Johnson County. Call once your gauge test shows pressure dropping with everything off.
+We find leaks on well systems around [Trafalgar](/service-area/#trafalgar), Bargersville and southern Johnson County. Call once your gauge test shows pressure dropping with everything off.
