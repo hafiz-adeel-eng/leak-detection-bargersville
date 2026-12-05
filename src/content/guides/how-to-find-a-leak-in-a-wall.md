@@ -76,7 +76,7 @@ Cutting drywall in the wrong place means a bigger patch, and with tile walls, br
 
 Once the source is marked, the opening can be small and in the right place. See [how professional leak detection works](/guides/leak-detection-methods/).
 
-## Don't wait on it
+## When a wall leak needs a professional
 
 The U.S. EPA recommends drying water-damaged materials within **24–48 hours** to prevent mold growth ([EPA mold guidance](https://www.epa.gov/mold)). A hidden leak can keep a wall wet for weeks. If you see signs, turn off the nearest fixture's shutoff valve if you know the source, and get it located.
 

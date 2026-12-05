@@ -9,7 +9,7 @@ service: { name: "Slab Leak Detection", url: "/services/slab-leak-detection/" }
 image: { name: "slab-leak-detection", alt: "Technician marking a slab leak on a tile floor so the repair opening stays small" }
 related: ["slab-leak-repair-options", "does-insurance-cover-slab-leaks", "leak-detection-cost"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 37
 faqs:
   - q: "How much does it cost to fix a slab leak?"
@@ -88,6 +88,6 @@ Clay soil under local slabs also matters. If a leak has run for months, the soil
 
 For how the repair is usually handled in a specific town, including floor types and reroute routes, see the pages for [slab leak repair in Greenwood](/service-area/greenwood/slab-leak-detection/), [Franklin](/service-area/franklin/slab-leak-detection/) and [Center Grove](/service-area/center-grove/slab-leak-detection/).
 
-## Get it located
+## Locate the leak before you price the repair
 
 We pinpoint slab leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Whiteland](/service-area/whiteland/), so your plumber can quote an accurate, minimal repair.

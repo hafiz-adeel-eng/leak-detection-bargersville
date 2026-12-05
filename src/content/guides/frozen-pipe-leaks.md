@@ -9,7 +9,7 @@ service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-lea
 image: { name: "thermal-imaging-inspection", alt: "Technician scanning an exterior wall with a thermal camera to find where a frozen pipe split and leaked" }
 related: ["outside-spigot-leaking", "burst-pipe-what-to-do", "burst-pipe-insurance-claim-indiana", "well-pump-keeps-running", "water-in-basement-or-crawl-space", "water-leak-emergency-what-to-do", "how-to-find-a-leak-in-a-wall", "how-to-find-an-underground-water-leak"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 17
 faqs:
   - q: "How do I know if a frozen pipe burst?"
@@ -27,6 +27,17 @@ faqs:
 ---
 
 Central Indiana winters regularly drop below 20°F, and that's when pipes in exterior walls, crawl spaces, garages and attics start to freeze. The tricky part is that a frozen pipe usually doesn't leak while it's frozen. The ice plugs the crack. The leak starts when things thaw, often inside a wall or under a floor where you can't see it. Here's how to check your home after a freeze and find a leak before it turns into mold and ruined drywall.
+
+## How to find a frozen pipe before it bursts
+
+If a faucet gives a trickle or nothing on a very cold morning, a pipe feeding it is probably frozen.
+
+1. **Open each faucet** in the house. If only some are dry, the frozen section is on the line to those fixtures; if all are dry, look near where the main enters the house.
+2. **Trace back from the dry fixture** toward the main, checking pipes in the coldest spots first: crawl spaces, exterior walls, the garage, unheated basements and sink cabinets on outside walls.
+3. **Feel and look along the pipe.** A frozen section feels much colder than the rest, may have frost on it, or bulges slightly.
+4. **Leave the faucet open** while you thaw it, so melting water can flow and relieve pressure, and thaw from the faucet end back with a hair dryer or space heater, never an open flame.
+
+If the frozen section is inside a wall, or a pipe already looks split, shut off the main before thawing, because the leak starts as the ice melts.
 
 ## Why frozen pipes leak
 

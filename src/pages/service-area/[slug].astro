@@ -170,7 +170,7 @@ const pageSchema = {
 
   <section class="section">
     <div class="container">
-      <div class="section-head"><span class="eyebrow">Nearby</span><h2>We also serve nearby towns</h2></div>
+      <div class="section-head"><span class="eyebrow">Nearby</span><h2>Towns near {l.name} we also serve</h2></div>
       <div class="chips">
         {nearby.map((a) => <a class="chip" href={locationUrl(a.slug)}><Icon name="pin" />Leak detection in {a.name}, IN</a>)}
         <a class="chip" href="/service-area/"><Icon name="pin" />All service areas</a>

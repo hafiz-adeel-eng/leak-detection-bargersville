@@ -9,7 +9,7 @@ service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-lea
 image: { name: "hidden-water-leak-detection", alt: "Technician checking a kitchen sink cabinet and the wall behind it for a hidden plumbing leak" }
 related: ["how-to-find-a-leak-in-a-wall", "refrigerator-water-line-leak", "how-to-find-a-water-leak-in-your-house"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 42
 faqs:
   - q: "Why is there water under my kitchen sink?"
@@ -25,6 +25,15 @@ faqs:
 ---
 
 A wet sink cabinet is one of the most common leaks in any home, and usually one of the easiest to fix, once you know which of the half-dozen connections under there is the culprit. Here's how to track it down in a kitchen or bathroom, and what to do when the leak is actually in the wall behind the cabinet.
+
+## Pipe leaking under the sink: what to do right now
+
+1. **Close the two shutoff valves** under the sink (turn them clockwise). If they're stuck or there are none, shut off the main water to the house.
+2. **Put a bowl or bucket** under the drip and pull everything out of the cabinet.
+3. **Dry the pipes with a paper towel**, then watch. A drip that comes back with the faucet off is on the supply side; one that only shows up while water drains is the trap or drain.
+4. **Don't keep using the sink** until you know which it is. Water soaking the cabinet floor swells particleboard within days.
+
+The steps below find the exact fitting.
 
 ## Before you start
 
@@ -86,6 +95,6 @@ Central Indiana's hard water leaves mineral crust on faucet cartridges, supply v
 
 In older Franklin and Greenwood kitchens, drain lines may still be metal and corrode from the inside, so a leak can come from the trap or the wall connection rather than the supply. In newer homes, check the dishwasher and disposal connections first.
 
-## Get help
+## When the sink leak isn't at the sink
 
 If your sink cabinet keeps getting wet and you can't see why, we find hidden leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Whiteland](/service-area/whiteland/) and [Center Grove](/service-area/center-grove/).

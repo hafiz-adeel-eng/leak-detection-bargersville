@@ -99,6 +99,6 @@ Central Indiana groundwater is hard, so sediment builds up in tank heaters faste
 
 Many local homes with tank heaters have a temperature and pressure relief valve that drips when pressure rises. If your home has a pressure reducing valve or a check valve, an expansion tank is often needed; a dripping relief valve is a common sign it is missing or failed.
 
-## Get help
+## When the water heater leak is hidden
 
 If your heater is dry but won't stop running, or the meter moves with the hot side open, call us. We find hot water leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Whiteland](/service-area/whiteland/). For a leak in the heater itself, a licensed plumber handles the repair or replacement.

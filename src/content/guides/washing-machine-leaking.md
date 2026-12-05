@@ -9,7 +9,7 @@ service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-lea
 image: { name: "hidden-water-leak-detection", alt: "Technician checking a laundry room floor and wall for hidden water damage from a leaking washer" }
 related: ["refrigerator-water-line-leak", "water-leaking-from-ceiling", "how-to-find-a-leak-in-a-wall"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 41
 faqs:
   - q: "Why is my washing machine leaking from the bottom?"
@@ -26,7 +26,7 @@ faqs:
 
 Washing machines move a lot of water through a few rubber hoses and a drain, often in a closet or upstairs laundry room where a leak can do real damage. Research by the **Insurance Institute for Business & Home Safety** found washing machine failures are among the top sources of home water damage claims, and that **supply hoses** were involved in more than half of them. Here's how to find where your washer is leaking and fix it.
 
-## Washing machine leaking? Find the source
+## Washing machine leaking from the bottom? Find the source by when and where
 
 Dry the floor, then run a short cycle and watch.
 
@@ -37,6 +37,8 @@ Dry the floor, then run a short cycle and watch.
 | **While draining** | **Drain hose**, **standpipe** overflowing, or a clogged drain |
 | **During the spin or wash** | **Drain pump**, internal hoses, or the **tub seal** |
 | **From the front** (front loader) | **Door gasket** torn or dirty |
+| **One bottom corner**, while draining | **Drain pump** or its filter cap, behind the lower front panel on most front loaders |
+| **The back**, any time | **Supply hose** ends or the **drain hose** clamp at the standpipe |
 | **Suds on the floor** | Too much or the wrong detergent |
 
 ## Supply hoses: check these first
@@ -94,6 +96,6 @@ Where the laundry sits changes the damage. Many newer two-story homes in Center 
 
 Hard water leaves scale in the washer's inlet valves and screens, and older rubber fill hoses crack with age. Replacing rubber hoses with braided ones and installing a drain pan with a sensor under an upstairs washer are two of the cheapest leak protections for a local home.
 
-## Get it found
+## When the laundry leak is in the wall
 
 If your laundry floor or the ceiling below stays wet, we find hidden leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Center Grove](/service-area/center-grove/).

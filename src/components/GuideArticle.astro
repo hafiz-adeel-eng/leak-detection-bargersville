@@ -108,7 +108,7 @@ const crumbs = d.path
           </div>
         </div>
 
-        <h2 class="faq-title" id="faq">Frequently asked questions</h2>
+        <h2 class="faq-title" id="faq">{d.h1.split(/[:(?]/)[0].trim()}: common questions</h2>
         <Faq items={d.faqs} openFirst={false} />
       </article>
 

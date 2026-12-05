@@ -9,7 +9,7 @@ service: { name: "Professional Leak Detection", url: "/" }
 image: { name: "underground-water-leak-detection", alt: "Water spraying from a cracked underground pipe while a technician reads the frequency display of an acoustic leak detector" }
 related: ["leak-detection-cost", "how-to-find-a-slab-leak", "how-to-find-an-underground-water-leak"]
 published: 2026-09-25
-updated: 2026-11-25
+updated: 2026-12-05
 order: 3
 faqs:
   - q: "How do professionals detect hidden water leaks?"
@@ -25,6 +25,10 @@ faqs:
 ---
 
 When people hear "leak detection," they often picture someone chipping away at the floor until they find wet soil. Professional leak detection is the opposite: the point is to find the leak *before* anything is broken. Here's how it works, and which method fits which kind of leak.
+
+## How does leak detection work?
+
+Leak detection works by narrowing the search in stages instead of opening things up to look. First a meter or pressure test proves water is escaping. Then the plumbing is split into sections with valves until one line is left. Finally that line is pinpointed from the surface: an acoustic microphone hears the hiss of pressurized water, a thermal camera shows the temperature difference wet materials make, or tracer gas rises through soil and concrete to a detector. The spot is marked, and only that spot is opened for the repair.
 
 ## Step 1: Confirm and isolate the leak
 

@@ -47,6 +47,16 @@ const allGuides = await getCollection('guides');
 // Up to 8 guides: a long list of titles repeats the guides hub instead of adding to the page.
 const guides = (s.guides.map((id) => allGuides.find((g) => g.id === id)).filter(Boolean) as typeof allGuides).slice(0, 8);
 const lower = s.name.toLowerCase();
+// Service-specific headings, so the leak service pages don't share one set of H2s.
+const H = {
+  causes: s.topic ? `What causes ${s.topic}?` : 'Common causes',
+  method: s.topic ? `How we pinpoint ${s.topic}` : L.method,
+  before: s.topicOne ? `What to do about ${s.topicOne} before we arrive` : 'What to do before we arrive',
+  after: s.topicOne ? `After ${s.topicOne} is found` : L.after,
+  cost: `What affects the cost of ${lower}`,
+  guides: s.topic ? `Guides about ${s.topic}` : 'Helpful guides',
+  faq: `${s.name}: questions homeowners ask`,
+};
 const url = `${base}${s.slug}/`;
 const serviceSchema = {
   '@type': 'Service',
@@ -84,7 +94,7 @@ const serviceSchema = {
           {s.signs.map((x) => <li><Icon name="check" /><span>{x}</span></li>)}
         </ul>
 
-        <h2>Common causes</h2>
+        <h2>{H.causes}</h2>
         <ul class="list">
           {s.causes.map((x) => <li><Icon name="check" /><span>{x}</span></li>)}
         </ul>
@@ -94,7 +104,7 @@ const serviceSchema = {
           <a class="btn btn-primary btn-sm" href={`tel:${site.phoneHref}`}><Icon name="phone" />{site.phone}</a>
         </div>
 
-        <h2>{L.method}</h2>
+        <h2>{H.method}</h2>
         <ol class="method-list">
           {s.method.map((m) => <li><b>{m.name}</b><span>{m.text}</span></li>)}
         </ol>
@@ -107,20 +117,20 @@ const serviceSchema = {
           </>
         ))}
 
-        <h2>What to do before we arrive</h2>
+        <h2>{H.before}</h2>
         <ul class="list">
           {s.beforeYouCall.map((x) => <li><Icon name="check" /><span>{x}</span></li>)}
         </ul>
 
-        <h2>{L.after}</h2>
+        <h2>{H.after}</h2>
         {s.after.map((p) => <p set:html={md(p)} />)}
 
-        <h2>What affects the cost</h2>
+        <h2>{H.cost}</h2>
         <p set:html={`${md(s.costNote)} ${L.cost}`} />
 
         {guides.length > 0 && (
           <div class="guide-links">
-            <h2>Helpful guides</h2>
+            <h2>{H.guides}</h2>
             <ul>{guides.map((g) => <li><a href={guideUrl(g)}><Icon name="report" />{g.data.h1}</a></li>)}</ul>
           </div>
         )}
@@ -129,7 +139,7 @@ const serviceSchema = {
         <p>We’re based in {site.city} and provide {lower} across {site.county} and nearby towns: {areas.map((a, i) => <>{i > 0 && (i === areas.length - 1 ? ' and ' : ', ')}<a href={locationUrl(a.slug)}>{a.name}</a></>)}.</p>
         {local.length > 0 && <p>Town pages for this service: {local.map((x, i) => <>{i > 0 && (i === local.length - 1 ? ' and ' : ', ')}<a href={townServiceUrl(x)}>{x.h1.replace(', IN', '')}</a></>)}.</p>}
 
-        <h2 id="faq">Frequently asked questions</h2>
+        <h2 id="faq">{H.faq}</h2>
         <Faq items={s.faqs} />
       </article>
 

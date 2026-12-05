@@ -46,11 +46,15 @@ export type Service = {
   guides: string[]; // related guide ids
   related: string[]; // related service slugs
   image: string; // alt text for the page photo
+  topic?: string; // plural noun for headings, e.g. "slab leaks"
+  topicOne?: string; // singular with article, e.g. "a slab leak"
 };
 
 export const services: Service[] = [
   {
     slug: 'slab-leak-detection',
+    topic: 'slab leaks',
+    topicOne: 'a slab leak',
     name: 'Slab Leak Detection',
     icon: 'slab',
     short: 'Warm spots on the floor or a meter that keeps running? We trace the line under the concrete.',
@@ -87,6 +91,16 @@ export const services: Service[] = [
       { name: 'Thermal imaging', text: 'A hot-water leak shows up as a warm bloom on the floor surface.' },
       { name: 'Tracer gas (when needed)', text: 'For quiet leaks in PEX or very small leaks that are hard to hear.' },
     ],
+    extra: [
+      {
+        h2: 'Slab-on-grade homes, manifolds and repair options',
+        paras: [
+          'In a **slab-on-grade** home the supply lines run in the gravel under the concrete, usually copper in older homes and PEX in newer ones. Many newer homes use a **manifold**: each fixture has its own PEX line from a central panel, so a leaking run can often be shut off and replaced on its own without opening the floor.',
+          'Once the leak is marked there are three repairs: a **spot repair** through one small opening, a **reroute** that abandons the line under the slab and runs a new one through walls or the attic, or a **repipe**. **Epoxy pipe lining**, which coats the inside of the old pipe, is offered by some companies for older copper; ask about its warranty and whether it suits a pipe that has already pinholed. See [slab leak repair options](/guides/slab-leak-repair-options/).',
+          'Waiting is the expensive option: the EPA estimates that household leaks waste nearly 10,000 gallons of water a year in the average home ([EPA WaterSense](https://www.epa.gov/watersense/fix-leak-week)), and a slab leak also soaks the soil under the foundation the whole time.',
+        ],
+      },
+    ],
     beforeYouCall: [
       'Do a meter test: turn off all water and watch the meter for one to two hours.',
       'Close the cold water inlet on the water heater. If the meter stops, the leak is on the hot side.',
@@ -110,6 +124,8 @@ export const services: Service[] = [
   },
   {
     slug: 'underground-water-leak-detection',
+    topic: 'underground water leaks',
+    topicOne: 'an underground water leak',
     name: 'Underground Water Leak Detection',
     icon: 'pipe',
     short: 'Soggy yard, low pressure or a high water bill. We find breaks in the buried line between the meter and the house.',
@@ -148,6 +164,13 @@ export const services: Service[] = [
     ],
     extra: [
       {
+        h2: 'Curb stop, pipe material and digging rules',
+        paras: [
+          'The utility’s shutoff, called the **curb stop** or curb box, usually sits by the meter pit near the street, and your section of the line starts there. In Johnson County that line is usually **polyethylene (PE)** or **PVC** in newer homes, **type K copper** in many older ones, and sometimes **galvanized steel** or, in the oldest homes, **lead**. Indiana American Water runs a lead service line replacement program; see its [lead service FAQs](https://amwater.com/inaw/water-quality/lead-and-drinking-water/lead-service-faqs).',
+          'Lines are buried below the central Indiana frost depth of about 30 to 36 inches, in **clay soil** that can carry water several feet before it surfaces. Before any digging, Indiana law requires a locate request to [Indiana 811](https://indiana811.org/) at least two full working days ahead. When the line is replaced rather than repaired, **trenchless** methods such as pipe bursting or directional boring pull a new line between two small pits instead of a trench.',
+        ],
+      },
+      {
         h2: 'Who is responsible for the line?',
         paras: [
           'In most areas, the homeowner owns the line from the meter to the house and the water utility owns the meter and the line up to it. If the leak looks like it’s at or near the meter, contact your water utility first. Rules vary, so confirm with your provider.',
@@ -175,6 +198,8 @@ export const services: Service[] = [
   },
   {
     slug: 'hidden-water-leak-detection',
+    topic: 'hidden water leaks',
+    topicOne: 'a hidden water leak',
     name: 'Hidden Water Leak Detection',
     icon: 'shower',
     short: 'Stains, musty smells or a high bill with no visible leak. We find leaks inside walls, floors and showers.',
@@ -213,6 +238,13 @@ export const services: Service[] = [
     ],
     extra: [
       {
+        h2: 'Toilets, inspection openings and cameras',
+        paras: [
+          'A toilet that rocks or leaks at the base after flushing usually has a failed **wax ring**, which can soak the subfloor for months before a stain shows on the ceiling below. See [toilet leaking at the base](/guides/toilet-leaking-at-base/).',
+          'When the source is narrowed to one bay of a wall, a small **inspection opening** or a **borescope**, a thin camera pushed through a hole the size of a coin, confirms the exact pipe before the repair opening is cut. Once it’s fixed, wet drywall and insulation should be dried within 24 to 48 hours to prevent mold, according to the [EPA](https://www.epa.gov/mold).',
+        ],
+      },
+      {
         h2: 'Shower leaks: pan, valve or grout?',
         paras: [
           'A shower can leak in three places, and they look the same from the outside. A **failed pan** leaks when water sits on the floor. A **valve or supply line** leaks all the time, or whenever the shower runs. **Grout and caulk** let splash water get behind tile. Testing each separately means you fix the real source instead of re-grouting and hoping.',
@@ -241,6 +273,8 @@ export const services: Service[] = [
   },
   {
     slug: 'pool-spa-leak-detection',
+    topic: 'pool and spa leaks',
+    topicOne: 'a pool or spa leak',
     name: 'Pool & Spa Leak Detection',
     icon: 'pool',
     short: 'Dye testing, pressure testing and underwater listening for shells, returns and skimmers.',
@@ -276,6 +310,15 @@ export const services: Service[] = [
       { name: 'Line pressure testing', text: 'Each return, skimmer and main drain line is tested one at a time.' },
       { name: 'Underwater and ground listening', text: 'A hydrophone and ground microphone pick up leaks in fittings and buried lines.' },
     ],
+    extra: [
+      {
+        h2: 'Pool type, auto-fill and spa leaks',
+        paras: [
+          'Where a pool leaks depends on how it’s built. **Vinyl liner** pools leak at tears and at the faceplates around skimmers, returns and lights. **Gunite** and **plaster** pools crack in the shell and at the tile line. **Fiberglass** pools leak mostly at fittings. An **auto-fill** valve can hide a leak for months by topping the pool up, so turn it off before a bucket test.',
+          'Spas and hot tubs leak at the **jets**, the **heater** connections, the **pump unions** and the shell, and a spa built into a pool shares plumbing with it, so both are tested together. **Swim spas** are tested like a large hot tub.',
+        ],
+      },
+    ],
     beforeYouCall: [
       'Run a 24-hour bucket test to confirm the leak.',
       'Keep the pool at its normal level and the equipment working so every line can be tested.',
@@ -296,6 +339,8 @@ export const services: Service[] = [
   },
   {
     slug: 'thermal-imaging-inspection',
+    topic: 'hidden moisture',
+    topicOne: 'hidden moisture',
     name: 'Thermal Imaging Inspection',
     icon: 'thermal',
     short: 'Infrared cameras spot moisture behind drywall and under flooring without cutting.',
@@ -330,6 +375,15 @@ export const services: Service[] = [
       { name: 'Acoustic listening (when needed)', text: 'Pinpoints a pressurized leak behind the thermal pattern.' },
       { name: 'Photo report', text: 'Thermal and regular photos side by side for your plumber and insurer.' },
     ],
+    extra: [
+      {
+        h2: 'What thermal imaging can and can’t show',
+        paras: [
+          'A thermal camera reads **surface temperature**, not water, and it can’t see through walls. Wet drywall reads cooler because water evaporating from it pulls heat away, and a hot-water leak reads warmer. Shiny surfaces like metal or glossy tile reflect heat (they have low **emissivity**), so readings there are checked another way. Every suspect spot is confirmed with a moisture meter before anything is opened.',
+          'It also finds leaks in **radiant floor heating**, condensation from **HVAC ducts** and air handlers, and roof or window leaks that show on ceilings. The camera needs a temperature difference, so the inspection is planned while the heat or air conditioning has been running. Moisture left in drywall or carpet can grow **mold** if it isn’t dried within 24 to 48 hours, according to the [EPA](https://www.epa.gov/mold).',
+        ],
+      },
+    ],
     beforeYouCall: [
       'Avoid running showers or appliances near the wet area on the day of the inspection, so the pattern stays clear.',
       'Note when the stain appeared and whether it grows after rain or after using a fixture.',
@@ -349,6 +403,8 @@ export const services: Service[] = [
   },
   {
     slug: 'irrigation-leak-detection',
+    topic: 'irrigation leaks',
+    topicOne: 'an irrigation leak',
     name: 'Irrigation Leak Detection',
     icon: 'sprinkler',
     short: 'Soggy lawn spots and weak zones, traced to the broken head, valve or buried line.',
@@ -384,6 +440,13 @@ export const services: Service[] = [
       { name: 'Line tracing and acoustic listening', text: 'Follows the buried pipe to the break.' },
     ],
     extra: [
+      {
+        h2: 'Valves, pipe and Indiana backflow rules',
+        paras: [
+          'Each zone is opened by a **solenoid valve** wired to the **controller**, or timer. A valve that won’t close leaks into its zone even with the controller off, and a zone that runs weak usually has a broken lateral or head. Mainlines are mostly **PVC** and laterals **polyethylene**, and low **pressure** at the heads is often the first sign of a break.',
+          'A sprinkler system connected to drinking water needs a **backflow preventer**, and Indiana rules ([327 IAC 8-10](https://iac.iga.in.gov/iac/iac_title?iact=327)) require testable devices to be tested every year by a certified tester. A backflow preventer cracked by a freeze is one of the most common spring leaks. Tracer gas is rarely needed on sprinkler lines, because they run shallow enough to trace and listen to directly.',
+        ],
+      },
       {
         h2: 'Irrigation leak or main water line leak?',
         paras: [

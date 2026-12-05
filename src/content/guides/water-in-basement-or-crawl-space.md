@@ -9,7 +9,7 @@ service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-lea
 image: { name: "thermal-imaging-inspection", alt: "Technician using a thermal camera to check a damp foundation wall for a plumbing leak versus seepage" }
 related: ["sump-pump-running-constantly", "water-softener-leaking", "how-to-find-a-water-leak-in-your-house", "frozen-pipe-leaks", "water-heater-leaking"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 22
 faqs:
   - q: "How do I know if water in my basement is from a pipe or from outside?"
@@ -89,6 +89,6 @@ Johnson County's glacial clay drains slowly, so after heavy rain or snowmelt it 
 
 A plumbing leak behaves differently: it appears near a pipe, keeps going in dry weather, and the water meter moves with everything off. Older crawl spaces in Franklin often have exposed supply lines and old drains, so check those first before blaming groundwater.
 
-## Get it checked
+## Find out if it's plumbing or groundwater
 
 We find basement and crawl-space leaks across Bargersville and Johnson County, including older homes in [Franklin](/service-area/franklin/) and homes on long lines and wells around [Trafalgar](/service-area/#trafalgar). If the meter test points to plumbing, call us to find the leak. If it points outside, a grading, drainage or waterproofing contractor is the right call.

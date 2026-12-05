@@ -88,6 +88,6 @@ On slab homes common around Bargersville and Whiteland, a failed wax ring lets w
 
 Hard water in central Indiana wears out fill valves and flappers faster, which causes running toilets rather than base leaks. Do a dye test in the tank: color in the bowl means the flapper is leaking; water on the floor means the seal, the supply connection or condensation.
 
-## Get it checked
+## Check the subfloor under the toilet
 
 We find hidden leaks around toilets, showers and tubs across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Whiteland](/service-area/whiteland/). If the floor is soft or the ceiling below is stained, call us to map the moisture before the repair.
