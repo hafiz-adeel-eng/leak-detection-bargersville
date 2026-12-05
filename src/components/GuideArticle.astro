@@ -91,7 +91,7 @@ const crumbs = d.path
 
         {localPages.length > 0 && (
           <div class="local-links">
-            <h2 id="local-help">Local help in Johnson County</h2>
+            <p class="box-title" id="local-help">Local help in Johnson County</p>
             <p>If you are in one of these towns, the page for your town covers the local water utility, soils and permits.</p>
             <ul>{localPages.map((p) => <li><a href={townServiceUrl(p)}>{p.h1}</a></li>)}</ul>
           </div>
@@ -99,7 +99,7 @@ const crumbs = d.path
 
         <div class="guide-cta">
           <div>
-            <h2>Still can’t find it?</h2>
+            <p class="box-title">Still can’t find it?</p>
             <p>Our {d.service.name.toLowerCase()} pinpoints the leak without tearing things up, so the repair starts in the right spot.</p>
           </div>
           <div class="ctas">
