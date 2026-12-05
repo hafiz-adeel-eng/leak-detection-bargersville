@@ -1,8 +1,8 @@
 ---
 title: "How to Find a Water Leak in Your House (Step-by-Step)"
-description: "How to find a water leak in your house: do the meter test, check toilets, faucets and appliances, then narrow down hidden leaks in walls, floors or the slab."
+description: "Start with the water meter. How to find a water leak in your house: toilets, faucets and appliances first, then hidden leaks in walls, floors or the slab."
 h1: "How to Find a Water Leak in Your House"
-quickAnswer: "Here’s how to find a water leak in your house. Start with your water meter: turn off every faucet and water-using appliance, note the reading, and wait one to two hours. If the meter moves, you have a leak. Then check toilets with a dye test, look under sinks and around the water heater, and close the main shutoff to tell whether the leak is inside the house or in the line outside."
+quickAnswer: "Start with your water meter: turn off every faucet and water-using appliance, note the reading, and wait one to two hours. If the meter moves, you have a leak. Then check toilets with a dye test, look under sinks and around the water heater, and close the main shutoff to tell whether the leak is inside the house or in the line outside."
 primaryKeyword: "find water leak in house"
 secondaryKeywords: ["how to find a water leak in your house", "i have a water leak in my house", "checking for water leaks", "detecting a water leak in your home", "can't find water leak", "find leaks in house", "locate water leak"]
 service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-leak-detection/" }
@@ -56,15 +56,15 @@ Work through the house room by room with a flashlight:
 
 | Where to look | What to check |
 |---|---|
-| Kitchen and bathroom sinks | Supply lines, shutoff valves and the drain trap for drips or water stains in the cabinet |
+| [Kitchen and bathroom sinks](/guides/leak-under-sink/) | Supply lines, shutoff valves and the drain trap for drips or water stains in the cabinet |
 | Faucets and showerheads | Drips after they're shut off |
-| Water heater | Puddles at the base, a dripping relief valve discharge pipe, damp fittings at the top |
-| Washing machine | Rubber supply hoses bulging, cracked or wet at the connections |
-| Refrigerator | The ice maker line behind the fridge |
-| Water softener | Water running to the drain when it isn't regenerating |
-| Outdoor spigots | Drips, and water pooling near the foundation |
+| [Water heater](/guides/water-heater-leaking/) | Puddles at the base, a dripping relief valve discharge pipe, damp fittings at the top |
+| [Washing machine](/guides/washing-machine-leaking/) | Rubber supply hoses bulging, cracked or wet at the connections |
+| [Refrigerator](/guides/refrigerator-water-line-leak/) | The ice maker line behind the fridge |
+| [Water softener](/guides/water-softener-leaking/) | Water running to the drain when it isn't regenerating |
+| [Outdoor spigots](/guides/outside-spigot-leaking/) | Drips, and water pooling near the foundation |
 
-If you find a drip, fix it and repeat the meter test. If the meter still moves, keep going.
+If you find a drip, fix it and repeat the meter test. If the meter still moves, keep going. To catch the next appliance leak early, a [smart water leak detector](/guides/smart-water-leak-detectors/) by the water heater and washer can alert your phone.
 
 ## Step 4: Split the house in half with the shutoff valves
 

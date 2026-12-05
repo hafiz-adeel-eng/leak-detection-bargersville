@@ -60,6 +60,8 @@ These are two separate costs:
 - **Detection** finds and marks the leak.
 - **Repair** opens the marked spot and fixes the pipe.
 
+Whether detection pays for itself depends on where the leak is; [is leak detection worth it](/guides/is-leak-detection-worth-it/) walks through when it does and when you can skip it.
+
 Good detection *lowers* the repair cost, because the plumber opens one small area instead of several. Without it, the "cost" of finding the leak shows up as extra tile, concrete, drywall and landscaping to replace.
 
 ## What does slab leak repair cost?

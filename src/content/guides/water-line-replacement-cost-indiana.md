@@ -90,6 +90,8 @@ Lot size is the biggest local factor. A typical subdivision home in Greenwood or
 
 Trenchless methods suit lines under driveways, mature trees or landscaping that is expensive to replace. Every option starts with an Indiana 811 locate at least two working days before digging.
 
+Line material and the utility's rules differ by town. See [water line leak detection in Greenwood](/service-area/greenwood/water-line-leak-detection/), [in Franklin](/service-area/franklin/water-line-leak-detection/), where older galvanized lines are common, and [in Center Grove](/service-area/center-grove/water-line-leak-detection/), where plastic lines call for tracer gas.
+
 ## Get the leak found first
 
 Whether you end up repairing or replacing, knowing exactly where the leak is and what the line is made of saves money. We locate buried service line leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Trafalgar](/service-area/#trafalgar), and mark the spot for your plumber.

@@ -1,8 +1,8 @@
 ---
 title: "How to Find a Leak in a Wall: Signs & Steps Before Cutting"
-description: "How to find a leak in a wall: the signs, how to tell a supply line from a drain, how to narrow down the spot, and what to do before cutting drywall."
+description: "Stain, bubbling paint or a musty smell? How to find a leak in a wall: tell a supply line from a drain, narrow the spot, and check before cutting drywall."
 h1: "How to Find a Leak in a Wall"
-quickAnswer: "Here’s how to find a leak in a wall. Look for stains, bubbling or peeling paint, soft drywall, warped baseboards and musty smells, usually near a bathroom, kitchen or laundry. Do a meter test to see if a supply line is leaking, run nearby fixtures to check drains, and use a moisture meter to find the wettest point. Professionals confirm the spot with thermal imaging and acoustic listening before any drywall is cut."
+quickAnswer: "Look for stains, bubbling or peeling paint, soft drywall, warped baseboards and musty smells, usually near a bathroom, kitchen or laundry. Do a meter test to see if a supply line is leaking, run nearby fixtures to check drains, and use a moisture meter to find the wettest point. Professionals confirm the spot with thermal imaging and acoustic listening before any drywall is cut."
 primaryKeyword: "find water leak in wall"
 secondaryKeywords: ["detect water leak behind wall", "finding a water leak in a wall", "water leak behind drywall", "find leaking pipe in wall", "detecting leaks behind walls", "wall leak detection", "hidden water leak"]
 service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-leak-detection/" }

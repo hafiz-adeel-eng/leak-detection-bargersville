@@ -46,7 +46,7 @@ Start with the places that got cold first:
 - **Exterior walls,** especially kitchen sinks and bathrooms on an outside wall
 - **Crawl spaces** and unheated basements
 - **Garages,** including water heaters and laundry lines
-- **Outside wall faucets** (hose bibs) and the pipe behind them
+- **Outside wall faucets** (hose bibs) and the pipe behind them; see [outside spigot leaking](/guides/outside-spigot-leaking/)
 - **Attics** with plumbing, and any pipes near vents or foundation openings
 - **The service line** where it enters the house, if it's shallow
 - **Sprinkler backflow devices** and lines that weren't drained for winter

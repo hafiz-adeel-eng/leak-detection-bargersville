@@ -83,6 +83,8 @@ In many subdivisions the service line runs from a meter pit near the sidewalk ac
 
 Before any concrete is cut or dug, Indiana 811 must be called at least two full working days ahead. Pinpointing the leak first means one saw cut and a small patch rather than removing a whole slab.
 
+Under a driveway in Greenwood, Franklin or Center Grove? The town pages for [Greenwood water line leaks](/service-area/greenwood/water-line-leak-detection/), [Franklin water line leaks](/service-area/franklin/water-line-leak-detection/) and [Center Grove water line leaks](/service-area/center-grove/water-line-leak-detection/) cover who owns which part of the line and how it is repaired.
+
 ## Don't wait
 
 A leak under a driveway runs 24 hours a day, adds to your water bill, and slowly erodes what's holding the concrete up. A freeze makes it worse: water in the base expands, and ice on the driveway surface becomes a slip hazard.

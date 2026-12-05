@@ -19,7 +19,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Sewer Line Leak Detection',
   serviceType: 'Sewer Line Leak Detection',
-  description: 'Sewer line leak detection in Bargersville: we confirm the leak, trace the buried line and pinpoint the break without digging up your yard. Call today.',
+  description: 'Sewage smell, soggy yard or repeat backups? Sewer line leak detection in Bargersville uses a camera and locator to find the break before anyone digs.',
   provider: { '@id': `${site.url}/#business` },
   areaServed: areas.map((a) => ({ '@type': 'City', name: `${a.name}, IN` })),
   url: `${site.url}/services/sewer-line-leak-detection/`,
@@ -28,7 +28,7 @@ import PageImage from '../../components/PageImage.astro';
 ---
 <Base
   title="Sewer Line Leak Detection in Bargersville, IN"
-  description="Sewer line leak detection in Bargersville: we confirm the leak, trace the buried line and pinpoint the break without digging up your yard. Call today."
+  description="Sewage smell, soggy yard or repeat backups? Sewer line leak detection in Bargersville uses a camera and locator to find the break before anyone digs."
   faqs={faqs}
   breadcrumbs={[{ name: 'Services', url: '/#services' }, { name: 'Sewer Line Leak Detection', url: '/services/sewer-line-leak-detection/' }]}
   schema={[serviceSchema]}
@@ -37,7 +37,7 @@ import PageImage from '../../components/PageImage.astro';
     <div class="container">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#services">Services</a><span>/</span><span>Sewer Line Leak Detection</span></nav>
       <h1>Sewer Line Leak Detection in Bargersville, IN</h1>
-      <p class="answer">Sewer line leak detection in {site.city} finds a break in the buried pipe that carries wastewater away from your home — without digging up your yard. We inspect the line with a camera, locate the problem from above and mark it, so the repair opens one small area instead of a trench.</p>
+      <p class="answer">A sewer line leak is a break in the buried pipe that carries wastewater away from your home, and it can be found without digging up your yard. We inspect the line with a camera, locate the problem from above and mark it, so the repair opens one small area instead of a trench.</p>
       <div class="ctas">
         <a class="btn btn-primary" href={`tel:${site.phoneHref}`}><Icon name="phone" />Call {site.phone}</a>
       </div>

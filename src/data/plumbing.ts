@@ -133,7 +133,7 @@ export const plumbing: Service[] = [
     whatIs: {
       h2: 'Why inspect before digging',
       paras: [
-        'A camera inspection shows **what** is wrong — roots, a crack, a collapsed section or a sag — and **where** it is. That keeps digging to the right spot, and tells you whether a spot repair or a larger replacement makes sense.',
+        'A camera inspection shows **what** is wrong — roots, a crack, a collapsed section or a sag — and **where** it is. That keeps digging to the right spot, and tells you whether a spot repair or a larger replacement makes sense. See [sewer line leak detection](/services/sewer-line-leak-detection/) for how the break is located.',
       ],
     },
     signs: [

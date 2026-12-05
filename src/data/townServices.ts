@@ -55,9 +55,9 @@ const greenwoodPages: TownServicePage[] = [
     image: 'slab-leak-detection',
     imageAlt: 'Technician listening through a tile floor with an acoustic sensor to find a slab leak',
     title: 'Slab Leak Detection in Greenwood, IN | No Guesswork',
-    description: 'Slab leak detection in Greenwood, IN (46142, 46143): warm floors, a meter that won’t stop or a high bill. We pinpoint the leak under the concrete and mark it.',
+    description: 'Warm floor or a meter that won’t stop in a 1990s or newer slab home? Slab leak detection in Greenwood, IN marks the leak, then it’s fixed at that spot.',
     h1: 'Slab Leak Detection in Greenwood, IN',
-    answer: 'Slab leak detection in Greenwood is a common call in the slab homes built since the 1990s. A slab leak is a water line leaking under the concrete floor of your Greenwood home. We confirm it at your meter, work out whether it’s on the hot or cold side, pressure-test that line, then listen through the floor and scan it with a thermal camera to mark the spot within inches. Nothing is broken to search; the only opening is the one made for the repair.',
+    answer: 'Slab leaks are a common call in the Greenwood homes built on concrete since the 1990s. A slab leak is a water line leaking under the concrete floor of your Greenwood home. We confirm it at your meter, work out whether it’s on the hot or cold side, pressure-test that line, then listen through the floor and scan it with a thermal camera to mark the spot within inches. Nothing is broken to search; the only opening is the one made for the repair.',
     primaryKeyword: 'slab leak detection greenwood in',
     secondaryKeywords: ['slab leak greenwood indiana', 'slab leak signs', 'hot water slab leak', 'leak under concrete floor greenwood', 'find slab leak without breaking floor'],
     glance: [
@@ -232,9 +232,9 @@ const greenwoodPages: TownServicePage[] = [
     image: 'underground-water-leak-detection',
     imageAlt: 'Technician tracing a buried water service line across a front yard with a ground microphone',
     title: 'Water Line Leak Detection in Greenwood, IN | Yard Leaks',
-    description: 'Water line leak detection in Greenwood, IN: soggy yard, low pressure or a meter that moves with the house shut off. We trace and pinpoint the buried line leak.',
+    description: 'Meter moving with the house shut off? Water line leak detection in Greenwood, IN traces the buried line from the meter, marks the leak and plans the repair.',
     h1: 'Water Line Leak Detection in Greenwood, IN',
-    answer: 'Water line leak detection in Greenwood covers the pipe you never see. Your water service line is the buried pipe that runs from the utility’s shutoff near the curb to your house. When it leaks, the water soaks into Greenwood’s clay soil instead of showing up indoors. We confirm the leak with your meter and house shutoff, trace the line across the yard, and listen to it with a ground microphone (or test it with tracer gas if it’s plastic) to mark the spot, so only one small hole is dug.',
+    answer: 'A water line leak in Greenwood is in the pipe you never see. Your water service line is the buried pipe that runs from the utility’s shutoff near the curb to your house. When it leaks, the water soaks into Greenwood’s clay soil instead of showing up indoors. We confirm the leak with your meter and house shutoff, trace the line across the yard, and listen to it with a ground microphone (or test it with tracer gas if it’s plastic) to mark the spot, so only one small hole is dug.',
     primaryKeyword: 'water line leak detection greenwood in',
     secondaryKeywords: ['underground water leak greenwood', 'main water line leak greenwood indiana', 'water service line leak', 'leak between meter and house', 'yard water leak detection'],
     glance: [
@@ -757,15 +757,21 @@ const relinkBlock = (b: TownBlock, self: string): TownBlock => ({
   table: b.table ? { head: b.table.head, rows: b.table.rows.map((r) => r.map((c) => relink(c, self))) } : undefined,
 });
 
+// Each merged page keeps its own title angle instead of one shared "| Find & Repair" ending.
+const TITLE: Record<string, string> = {
+  '/service-area/greenwood/slab-leak-detection/': 'Slab Leak Detection in Greenwood, IN | Find It, Fix It',
+  '/service-area/franklin/slab-leak-detection/': 'Slab Leak Detection in Franklin, IN | Repair or Reroute',
+  '/service-area/center-grove/water-line-leak-detection/': 'Water Line Leak Detection in Center Grove, IN | Tracer Gas',
+};
+
 function merge(d: TownServicePage, r: TownServicePage): TownServicePage {
   const self = townServiceUrl(d);
-  const topic = d.slug === 'slab-leak-detection' ? 'Slab Leak' : 'Water Line Leak';
   const seenQ = new Set<string>();
   const faqs = [...d.faqs, ...r.faqs].filter((f) => (seenQ.has(f.q) ? false : (seenQ.add(f.q), true)));
   const guides = [...new Set([...d.guides, ...r.guides])];
   return {
     ...d,
-    title: `${topic} Detection in ${d.townName}, IN | Find & Repair`,
+    title: TITLE[self] ?? d.title,
     answer: relink(d.answer, self),
     secondaryKeywords: [...new Set([...d.secondaryKeywords, r.primaryKeyword, ...r.secondaryKeywords])],
     blocks: [...d.blocks, ...r.blocks].map((b) => relinkBlock(b, self)),

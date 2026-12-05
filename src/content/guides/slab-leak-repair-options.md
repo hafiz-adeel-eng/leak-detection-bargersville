@@ -93,6 +93,8 @@ The house style here often decides it. Single-story ranches around Bargersville 
 
 Water quality is the other local factor. Central Indiana's hard water and the age of copper in 1990s homes mean a second leak is more likely if one line has already failed. If this is the second slab leak in a few years, ask for a reroute or repipe price alongside the spot repair.
 
+The town pages compare spot repair and reroute for local homes: [Greenwood slab leaks](/service-area/greenwood/slab-leak-detection/), [Franklin slab leaks](/service-area/franklin/slab-leak-detection/) and [Center Grove slab leaks](/service-area/center-grove/slab-leak-detection/), where manifold plumbing often makes a reroute simpler.
+
 ## Need the leak found first?
 
 We locate slab leaks across Bargersville and Johnson County without breaking the floor to search. Call to describe what you're noticing.

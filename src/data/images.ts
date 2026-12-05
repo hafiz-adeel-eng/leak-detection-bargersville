@@ -24,14 +24,14 @@ export const kwSlug = (kw: string) =>
   kw.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 // The page's lead image: /images/<keyword-slug>.webp (made by scripts/keyword-images.mjs from the page's
-// base photo), with alt text that starts with the target keyword and then describes the photo.
+// base photo). The alt text describes what the photo shows; it is not a place for the keyword.
 export function pageImage(path: string, desc: string): { src: string; alt: string } | null {
   const k = kwMap[path];
   if (!k) return null;
   const src = image(kwSlug(k.kw));
   if (!src) return null;
   const d = desc.trim().replace(/\.$/, '');
-  return { src, alt: `${k.kw}: ${d.charAt(0).toLowerCase()}${d.slice(1)}` };
+  return { src, alt: `${d.charAt(0).toUpperCase()}${d.slice(1)}` };
 }
 
 // Default photo descriptions for each base image, used when a page has no alt text of its own.
