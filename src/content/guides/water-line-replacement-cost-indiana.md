@@ -7,7 +7,7 @@ primaryKeyword: "water line replacement cost indiana"
 secondaryKeywords: ["main water line replacement cost", "cost to replace water line from meter to house", "main water line leak repair cost", "underground water line repair cost", "trenchless water line replacement cost", "water line replacement cost johnson county in", "who pays for water line repair indiana"]
 service: { name: "Underground Water Leak Detection", url: "/services/underground-water-leak-detection/" }
 image: { name: "underground-water-leak-detection", alt: "Exposed buried water service line leaking in a yard, pinpointed before any trench was dug" }
-related: ["galvanized-pipe-replacement", "whole-house-repipe-cost", "how-to-find-an-underground-water-leak", "water-leak-under-driveway", "low-water-pressure-leak"]
+related: ["whole-house-repipe-cost", "how-to-find-an-underground-water-leak", "water-leak-under-driveway", "low-water-pressure-leak"]
 published: 2026-09-27
 updated: 2026-11-25
 order: 23
@@ -92,4 +92,4 @@ Trenchless methods suit lines under driveways, mature trees or landscaping that 
 
 ## Get the leak found first
 
-Whether you end up repairing or replacing, knowing exactly where the leak is and what the line is made of saves money. We locate buried service line leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Trafalgar](/service-area/trafalgar/), and mark the spot for your plumber.
+Whether you end up repairing or replacing, knowing exactly where the leak is and what the line is made of saves money. We locate buried service line leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Trafalgar](/service-area/#trafalgar), and mark the spot for your plumber.

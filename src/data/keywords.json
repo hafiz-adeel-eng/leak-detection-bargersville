@@ -31,10 +31,6 @@
   "kw": "Frozen pipe leaks",
   "base": "thermal-imaging-inspection"
  },
- "/guides/galvanized-pipe-replacement/": {
-  "kw": "Galvanized pipe replacement",
-  "base": "underground-water-leak-detection"
- },
  "/guides/how-to-choose-a-leak-detection-company/": {
   "kw": "How to choose a leak detection company",
   "base": "hero"
@@ -94,10 +90,6 @@
  "/guides/pinhole-leaks-copper-pipes/": {
   "kw": "Pinhole leaks in copper pipes",
   "base": "slab-leak-detection"
- },
- "/guides/polybutylene-pipe-replacement/": {
-  "kw": "Polybutylene pipe replacement",
-  "base": "hidden-water-leak-detection"
  },
  "/guides/refrigerator-water-line-leak/": {
   "kw": "Refrigerator water line leak",
@@ -183,41 +175,9 @@
   "kw": "Leak detection cost",
   "base": "slab-leak-detection"
  },
- "/leak-detection-indianapolis/": {
-  "kw": "Leak detection in Indianapolis",
-  "base": "slab-leak-detection"
- },
- "/plumber-franklin-in/": {
-  "kw": "Plumber in Franklin, IN",
-  "base": "hidden-water-leak-detection"
- },
- "/plumber-greenwood-in/": {
-  "kw": "Plumber in Greenwood, IN",
-  "base": "underground-water-leak-detection"
- },
  "/plumbing/": {
   "kw": "Plumbing in Bargersville",
   "base": "underground-water-leak-detection"
- },
- "/plumbing/drain-cleaning/": {
-  "kw": "Drain cleaning in Bargersville",
-  "base": "hidden-water-leak-detection"
- },
- "/plumbing/emergency-plumber/": {
-  "kw": "Emergency plumber in Bargersville",
-  "base": "hidden-water-leak-detection"
- },
- "/plumbing/pipe-repair/": {
-  "kw": "Pipe repair in Bargersville",
-  "base": "thermal-imaging-inspection"
- },
- "/plumbing/sewer-line-repair/": {
-  "kw": "Sewer line repair in Bargersville",
-  "base": "underground-water-leak-detection"
- },
- "/plumbing/water-heater-repair/": {
-  "kw": "Water heater repair in Bargersville",
-  "base": "hidden-water-leak-detection"
  },
  "/service-area/": {
   "kw": "Leak detection service area",
@@ -227,125 +187,37 @@
   "kw": "Leak detection in Center Grove",
   "base": "slab-leak-detection"
  },
- "/service-area/center-grove/hidden-leak-detection/": {
-  "kw": "Hidden leak detection in Center Grove",
-  "base": "hidden-water-leak-detection"
- },
- "/service-area/center-grove/pipe-leak-repair/": {
-  "kw": "Pipe leak repair in Center Grove",
-  "base": "thermal-imaging-inspection"
- },
- "/service-area/center-grove/pool-leak-detection/": {
-  "kw": "Pool leak detection in Center Grove",
-  "base": "pool-spa-leak-detection"
- },
  "/service-area/center-grove/slab-leak-detection/": {
   "kw": "Slab leak detection in Center Grove",
   "base": "slab-leak-detection"
  },
- "/service-area/center-grove/slab-leak-repair/": {
-  "kw": "Slab leak repair in Center Grove",
-  "base": "slab-leak-detection"
- },
- "/service-area/center-grove/sprinkler-leak-detection/": {
-  "kw": "Sprinkler leak detection in Center Grove",
-  "base": "irrigation-leak-detection"
- },
  "/service-area/center-grove/water-line-leak-detection/": {
   "kw": "Water line leak detection in Center Grove",
-  "base": "underground-water-leak-detection"
- },
- "/service-area/center-grove/water-line-repair/": {
-  "kw": "Water line repair in Center Grove",
   "base": "underground-water-leak-detection"
  },
  "/service-area/franklin/": {
   "kw": "Leak detection in Franklin",
   "base": "hidden-water-leak-detection"
  },
- "/service-area/franklin/crawl-space-leak-detection/": {
-  "kw": "Crawl space leak detection in Franklin",
-  "base": "hidden-water-leak-detection"
- },
- "/service-area/franklin/hidden-leak-detection/": {
-  "kw": "Hidden leak detection in Franklin",
-  "base": "hidden-water-leak-detection"
- },
- "/service-area/franklin/pipe-leak-repair/": {
-  "kw": "Pipe leak repair in Franklin",
-  "base": "thermal-imaging-inspection"
- },
  "/service-area/franklin/slab-leak-detection/": {
   "kw": "Slab leak detection in Franklin",
   "base": "slab-leak-detection"
  },
- "/service-area/franklin/slab-leak-repair/": {
-  "kw": "Slab leak repair in Franklin",
-  "base": "slab-leak-detection"
- },
- "/service-area/franklin/thermal-imaging-leak-inspection/": {
-  "kw": "Thermal imaging leak inspection in Franklin",
-  "base": "thermal-imaging-inspection"
- },
  "/service-area/franklin/water-line-leak-detection/": {
   "kw": "Water line leak detection in Franklin",
-  "base": "underground-water-leak-detection"
- },
- "/service-area/franklin/water-line-repair/": {
-  "kw": "Water line repair in Franklin",
   "base": "underground-water-leak-detection"
  },
  "/service-area/greenwood/": {
   "kw": "Leak detection in Greenwood",
   "base": "underground-water-leak-detection"
  },
- "/service-area/greenwood/hidden-leak-detection/": {
-  "kw": "Hidden leak detection in Greenwood",
-  "base": "hidden-water-leak-detection"
- },
- "/service-area/greenwood/pipe-leak-repair/": {
-  "kw": "Pipe leak repair in Greenwood",
-  "base": "thermal-imaging-inspection"
- },
- "/service-area/greenwood/pool-leak-detection/": {
-  "kw": "Pool leak detection in Greenwood",
-  "base": "pool-spa-leak-detection"
- },
  "/service-area/greenwood/slab-leak-detection/": {
   "kw": "Slab leak detection in Greenwood",
   "base": "slab-leak-detection"
  },
- "/service-area/greenwood/slab-leak-repair/": {
-  "kw": "Slab leak repair in Greenwood",
-  "base": "slab-leak-detection"
- },
- "/service-area/greenwood/sprinkler-leak-detection/": {
-  "kw": "Sprinkler leak detection in Greenwood",
-  "base": "irrigation-leak-detection"
- },
  "/service-area/greenwood/water-line-leak-detection/": {
   "kw": "Water line leak detection in Greenwood",
   "base": "underground-water-leak-detection"
- },
- "/service-area/greenwood/water-line-repair/": {
-  "kw": "Water line repair in Greenwood",
-  "base": "underground-water-leak-detection"
- },
- "/service-area/morgantown/": {
-  "kw": "Leak detection in Morgantown",
-  "base": "underground-water-leak-detection"
- },
- "/service-area/nineveh/": {
-  "kw": "Leak detection in Nineveh",
-  "base": "irrigation-leak-detection"
- },
- "/service-area/southport/": {
-  "kw": "Leak detection in Southport",
-  "base": "thermal-imaging-inspection"
- },
- "/service-area/trafalgar/": {
-  "kw": "Leak detection in Trafalgar",
-  "base": "hero"
  },
  "/service-area/whiteland/": {
   "kw": "Leak detection in Whiteland",

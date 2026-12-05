@@ -5,12 +5,23 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "leak-detection-bargersville",
   "compatibility_date": "2025-09-01",
+  // Only answers the removed out-of-area URLs with 410 Gone; everything else is static assets.
+  "main": "./worker/index.js",
   "build": {
     "command": "npm run build"
   },
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/leak-detection",
+      "/leak-detection/*",
+      "/services/slab-leak-detection-and-repair-gainesville",
+      "/services/slab-leak-detection-and-repair-gainesville/",
+      "/services/gas-leak-detection-brighton",
+      "/services/gas-leak-detection-brighton/"
+    ]
   },
   "previews": {}
 }

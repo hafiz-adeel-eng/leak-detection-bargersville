@@ -123,7 +123,7 @@ export const centerGrovePages: TownServicePage[] = [
             ['Leak under cabinets, an island or large tile', 'Reroute'],
             ['PEX manifold home, one fixture line leaking', 'Reroute that line'],
             ['Copper line with a second pinhole', 'Reroute or replace that run'],
-            ['Polybutylene anywhere in the house', 'Plan a repipe; see [polybutylene pipe replacement](/guides/polybutylene-pipe-replacement/)'],
+            ['Polybutylene anywhere in the house', 'Plan a repipe; see [polybutylene pipe replacement](/guides/whole-house-repipe-cost/#polybutylene-pipe-identify-it-insurance-and-home-sales)'],
           ],
         },
       },
@@ -158,7 +158,7 @@ export const centerGrovePages: TownServicePage[] = [
       { q: 'Do you repair slab leaks in Center Grove?', a: 'Yes. We pinpoint the leak and our plumbing partner makes the repair, or we give your own plumber the marked spot and report.' },
       { q: 'How long does a reroute take?', a: 'A single-line PEX reroute is often done in a day. Larger copper reroutes can take one to two days.' },
     ],
-    guides: ['slab-leak-repair-options', 'slab-leak-repair-cost', 'polybutylene-pipe-replacement', 'whole-house-repipe-cost'],
+    guides: ['slab-leak-repair-options', 'slab-leak-repair-cost', 'whole-house-repipe-cost'],
   },
 
   // ───────────────────────────── Water line leak detection ─────────────────────────────
@@ -305,7 +305,7 @@ export const centerGrovePages: TownServicePage[] = [
       { q: 'Do you handle 811?', a: 'The plumber making the repair places the Indiana 811 request at least two full working days before digging.' },
       { q: 'How long does a water line repair take?', a: 'A single repair at a marked spot is usually done in a few hours once utilities are marked.' },
     ],
-    guides: ['water-line-replacement-cost-indiana', 'water-leak-under-driveway', 'how-to-find-an-underground-water-leak', 'polybutylene-pipe-replacement'],
+    guides: ['water-line-replacement-cost-indiana', 'water-leak-under-driveway', 'how-to-find-an-underground-water-leak', 'whole-house-repipe-cost'],
   },
 
   // ───────────────────────────── Pool leak detection ─────────────────────────────
@@ -606,8 +606,8 @@ export const centerGrovePages: TownServicePage[] = [
       {
         h2: 'Polybutylene in Center Grove homes',
         paras: [
-          'Gray **polybutylene** supply pipe was installed in many U.S. homes from the late 1970s to the mid-1990s, and some homes in the area have it. It fails without warning, usually at the fittings. If a leak turns up polybutylene, plan to replace it rather than patch it. See [polybutylene pipe replacement](/guides/polybutylene-pipe-replacement/) and [whole-house repipe cost](/guides/whole-house-repipe-cost/).',
-          'Need other plumbing work? See our [plumber in Greenwood](/plumber-greenwood-in/) page, which covers Center Grove too.',
+          'Gray **polybutylene** supply pipe was installed in many U.S. homes from the late 1970s to the mid-1990s, and some homes in the area have it. It fails without warning, usually at the fittings. If a leak turns up polybutylene, plan to replace it rather than patch it. See [polybutylene pipe replacement](/guides/whole-house-repipe-cost/#polybutylene-pipe-identify-it-insurance-and-home-sales) and [whole-house repipe cost](/guides/whole-house-repipe-cost/).',
+          'Need other plumbing work? See our [plumbing services](/plumbing/) page, which covers Center Grove too.',
         ],
       },
     ],
@@ -617,6 +617,6 @@ export const centerGrovePages: TownServicePage[] = [
       { q: 'Should I replace polybutylene pipe after one leak?', a: 'Yes, plan to. Polybutylene fails at fittings and along the pipe without warning, so one leak is a sign more are coming.' },
       { q: 'Do you serve all of White River Township?', a: 'Yes. Center Grove and White River Township are next to our base in Bargersville.' },
     ],
-    guides: ['polybutylene-pipe-replacement', 'outside-spigot-leaking', 'frozen-pipe-leaks', 'burst-pipe-what-to-do'],
+    guides: ['whole-house-repipe-cost', 'outside-spigot-leaking', 'frozen-pipe-leaks', 'burst-pipe-what-to-do'],
   },
 ];

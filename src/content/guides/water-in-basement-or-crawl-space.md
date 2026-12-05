@@ -91,4 +91,4 @@ A plumbing leak behaves differently: it appears near a pipe, keeps going in dry 
 
 ## Get it checked
 
-We find basement and crawl-space leaks across Bargersville and Johnson County, including older homes in [Franklin](/service-area/franklin/) and homes on long lines and wells around [Trafalgar](/service-area/trafalgar/). If the meter test points to plumbing, call us to find the leak. If it points outside, a grading, drainage or waterproofing contractor is the right call.
+We find basement and crawl-space leaks across Bargersville and Johnson County, including older homes in [Franklin](/service-area/franklin/) and homes on long lines and wells around [Trafalgar](/service-area/#trafalgar). If the meter test points to plumbing, call us to find the leak. If it points outside, a grading, drainage or waterproofing contractor is the right call.

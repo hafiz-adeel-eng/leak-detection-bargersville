@@ -143,8 +143,8 @@ export const franklinPages: TownServicePage[] = [
         h2: 'When a repipe is the better answer',
         list: [
           'You’ve had leaks in more than one place in the last few years.',
-          'The house still has a lot of **galvanized steel**, with low pressure or rusty water. See [galvanized pipe replacement](/guides/galvanized-pipe-replacement/).',
-          'There is gray **polybutylene** pipe anywhere in the house. See [polybutylene pipe replacement](/guides/polybutylene-pipe-replacement/).',
+          'The house still has a lot of **galvanized steel**, with low pressure or rusty water. See [galvanized pipe replacement](/guides/whole-house-repipe-cost/#galvanized-steel-pipe-identify-it-and-the-lead-question).',
+          'There is gray **polybutylene** pipe anywhere in the house. See [polybutylene pipe replacement](/guides/whole-house-repipe-cost/#polybutylene-pipe-identify-it-insurance-and-home-sales).',
           'You’re planning a remodel that opens walls anyway.',
         ],
         after: ['See [whole-house repipe cost](/guides/whole-house-repipe-cost/) for what a repipe involves and costs.'],
@@ -170,7 +170,7 @@ export const franklinPages: TownServicePage[] = [
       { q: 'Is it worth rerouting after just one leak?', a: 'It can be, if the pipe is old copper or galvanized or the leak is under cabinets or expensive flooring. For a first leak on a line in good condition, a spot repair is usually the better value.' },
       { q: 'How soon should a slab leak be repaired?', a: 'As soon as you can. Water under a slab soaks flooring, can wash out soil and grow mold, and a hot-side leak keeps the water heater running. Close the main shutoff overnight if the repair is a few days away.' },
     ],
-    guides: ['slab-leak-repair-cost', 'slab-leak-repair-options', 'galvanized-pipe-replacement', 'does-insurance-cover-slab-leaks'],
+    guides: ['slab-leak-repair-cost', 'slab-leak-repair-options', 'whole-house-repipe-cost', 'does-insurance-cover-slab-leaks'],
   },
 
   // ───────────────────────────── Water line leak detection ─────────────────────────────
@@ -241,7 +241,7 @@ export const franklinPages: TownServicePage[] = [
       { q: 'Can you find a leak in an old galvanized line?', a: 'Yes. Metal pipe carries sound well, so acoustic listening usually pinpoints the leak. Because galvanized lines rust at every joint, we’ll also tell you if the line looks due for replacement.' },
       { q: 'What if my line is plastic?', a: 'We use tracer gas, which escapes at the leak and is picked up by a sensor at the surface, together with tracing the route of the line.' },
     ],
-    guides: ['how-to-find-an-underground-water-leak', 'water-in-basement-or-crawl-space', 'galvanized-pipe-replacement', 'low-water-pressure-leak'],
+    guides: ['how-to-find-an-underground-water-leak', 'water-in-basement-or-crawl-space', 'whole-house-repipe-cost', 'low-water-pressure-leak'],
   },
 
   // ───────────────────────────── Water line repair ─────────────────────────────
@@ -316,7 +316,7 @@ export const franklinPages: TownServicePage[] = [
       { q: 'Does Indiana American Water pay to replace lead lines?', a: 'Its lead service line replacement program replaces lead lines, including the customer side, at no direct cost to customers. Ask the utility if your line might be lead.' },
       { q: 'Do I need to call 811?', a: 'Yes. Indiana law requires an 811 request at least two full working days before digging. The plumber doing the repair usually places it.' },
     ],
-    guides: ['water-line-replacement-cost-indiana', 'galvanized-pipe-replacement', 'water-leak-under-driveway', 'how-to-find-an-underground-water-leak'],
+    guides: ['water-line-replacement-cost-indiana', 'whole-house-repipe-cost', 'water-leak-under-driveway', 'how-to-find-an-underground-water-leak'],
   },
 
   // ───────────────────────────── Hidden leak detection ─────────────────────────────
@@ -394,7 +394,7 @@ export const franklinPages: TownServicePage[] = [
       { q: 'My ceiling stain only grows after showers. What is it?', a: 'Usually a shower pan, valve, drain or grout problem, not a supply line. A flood test of the shower and fixture-by-fixture testing confirm it.' },
       { q: 'Do you check for leaks before someone buys an older home?', a: 'Yes. A thermal and moisture inspection with a photo report can show hidden leaks before you buy. See our thermal imaging page for Franklin.' },
     ],
-    guides: ['how-to-find-a-leak-in-a-wall', 'water-leaking-from-ceiling', 'galvanized-pipe-replacement', 'shower-pan-leak'],
+    guides: ['how-to-find-a-leak-in-a-wall', 'water-leaking-from-ceiling', 'whole-house-repipe-cost', 'shower-pan-leak'],
   },
 
   // ───────────────────────────── Pipe leak repair ─────────────────────────────
@@ -450,7 +450,7 @@ export const franklinPages: TownServicePage[] = [
         h2: 'Repair a section or start replacing?',
         list: [
           'One leak from a freeze or a single bad fitting: **repair the section**.',
-          'Rust-colored water, low pressure and a galvanized leak: **replace that run**, and plan the rest. See [galvanized pipe replacement](/guides/galvanized-pipe-replacement/).',
+          'Rust-colored water, low pressure and a galvanized leak: **replace that run**, and plan the rest. See [galvanized pipe replacement](/guides/whole-house-repipe-cost/#galvanized-steel-pipe-identify-it-and-the-lead-question).',
           'A second pinhole on the same copper line: **replace that line**. See [pinhole leaks in copper pipes](/guides/pinhole-leaks-copper-pipes/).',
           'Leaks in several places within a year: **consider a repipe**. See [whole-house repipe cost](/guides/whole-house-repipe-cost/).',
         ],
@@ -463,7 +463,7 @@ export const franklinPages: TownServicePage[] = [
           'On the coldest nights, open sink cabinets on outside walls and let a faucet drip.',
           'Know where your main shutoff is and make sure it turns. Old gate valves often stick; see [how to shut off the water to your house](/guides/how-to-shut-off-water-to-house/).',
         ],
-        after: ['Need other plumbing work? See our [plumber in Franklin](/plumber-franklin-in/) page.'],
+        after: ['Need other plumbing work? See our [plumbing services](/plumbing/) page.'],
       },
     ],
     faqs: [
@@ -472,7 +472,7 @@ export const franklinPages: TownServicePage[] = [
       { q: 'My main shutoff valve won’t turn. What now?', a: 'Old gate valves often seize. Don’t force it hard enough to break it. Call your water utility, which can close its valve near the curb, and have the house valve replaced during the repair.' },
       { q: 'Will patching plaster after a pipe repair be noticeable?', a: 'A small, clean opening at the marked spot patches far better than several exploratory holes. That’s the main reason to pinpoint the leak before opening anything.' },
     ],
-    guides: ['galvanized-pipe-replacement', 'frozen-pipe-leaks', 'burst-pipe-what-to-do', 'pinhole-leaks-copper-pipes'],
+    guides: ['whole-house-repipe-cost', 'frozen-pipe-leaks', 'burst-pipe-what-to-do', 'pinhole-leaks-copper-pipes'],
   },
 
   // ───────────────────────────── Basement & crawl space ─────────────────────────────
