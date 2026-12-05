@@ -88,6 +88,6 @@ Many kitchens in Greenwood, Center Grove and Bargersville subdivisions feed the 
 
 Central Indiana's hard water also clogs the inlet screen on the fridge's water valve over time, which can cause the valve to stick and drip. If the ice maker has slowed down and the floor is damp, check the valve before the line.
 
-## Get it found
+## When the fridge line leaks under the floor
 
 If the fridge line is dry but the floor near it keeps getting wet, the leak may be in a pipe under the floor or in the wall. We find hidden kitchen leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Whiteland](/service-area/whiteland/).

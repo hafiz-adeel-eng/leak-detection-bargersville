@@ -9,7 +9,7 @@ service: { name: "Slab Leak Detection", url: "/services/slab-leak-detection/" }
 image: { name: "slab-leak-detection", alt: "Technician pinpointing a slab leak with an acoustic ground microphone before any concrete is opened" }
 related: ["slab-leak-repair-cost", "whole-house-repipe-cost", "water-line-replacement-cost-indiana", "how-to-find-a-slab-leak", "does-insurance-cover-slab-leaks", "leak-detection-cost"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 15
 faqs:
   - q: "What is the best way to fix a slab leak?"

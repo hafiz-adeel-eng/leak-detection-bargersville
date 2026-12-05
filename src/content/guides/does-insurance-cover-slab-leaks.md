@@ -9,7 +9,7 @@ service: { name: "Slab Leak Detection", url: "/services/slab-leak-detection/" }
 image: { name: "thermal-imaging-inspection", alt: "Technician documenting moisture on a water-stained wall with a thermal camera for an insurance report" }
 related: ["slab-leak-repair-cost", "burst-pipe-insurance-claim-indiana", "slab-leak-repair-options", "water-leak-emergency-what-to-do", "how-to-find-a-slab-leak"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 16
 faqs:
   - q: "Does insurance pay to fix the broken pipe under my slab?"
@@ -55,6 +55,14 @@ This is why acting early matters. If you notice [the signs of a slab leak](/guid
 4. **Get the leak located and documented.** A report with the marked location, photos and readings shows where the water came from.
 5. **Keep every receipt** — detection, drying, repairs and anything you replace.
 6. **Keep your water bills** that show the jump in usage.
+
+## Does a home warranty cover slab leaks?
+
+Sometimes, but usually less than homeowners expect. A home warranty is a service contract, not insurance, and many plans either exclude slab leaks or cover only the pipe repair up to a dollar limit. Access costs (breaking and restoring the floor) and the water damage itself are commonly excluded, and pre-existing problems or leaks from freezing are often denied. Read your contract for the words "slab," "under-slab" or "access," and ask the warranty company before anyone opens the floor. Homeowners insurance is the policy that may pay for sudden water damage; the warranty, if anything, helps with the pipe.
+
+## Getting help with a slab leak claim
+
+If the claim is large or the insurer disputes it, a **public adjuster** can work on your side. Public adjusters in Indiana are licensed by the Indiana Department of Insurance and are paid a percentage of the settlement, so get the rate in writing and check the license before signing. Either way, the strongest claims have a detection report that shows where the leak is, which line it's on, and photos of the readings.
 
 ## Where leak detection helps
 

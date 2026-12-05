@@ -8,7 +8,7 @@ secondaryKeywords: ["water leak detector residential", "best water leak detector
 service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-leak-detection/" }
 related: ["refrigerator-water-line-leak", "how-to-find-a-water-leak-in-your-house", "why-is-my-water-bill-so-high", "leak-detection-methods"]
 published: 2026-09-25
-updated: 2026-11-25
+updated: 2026-12-05
 order: 9
 faqs:
   - q: "Do smart water leak detectors actually work?"
@@ -52,6 +52,20 @@ These are sudden, visible leaks. Catching them in minutes instead of days is whe
 - **Tell a leak from normal use,** without a learning period, and slow drips can be too small to trigger an alert.
 
 > **In short:** a smart detector tells you **that** you have a leak. Professional leak detection tells you **where** it is.
+
+## Smart water shutoff valve vs. leak detector
+
+A **leak detector** (a spot sensor) senses water on the floor and sends an alert. It can't stop the flow. A **smart shutoff valve** is installed on the main line and closes the water itself, either when it sees unusual flow or when a linked sensor goes off.
+
+| | Spot leak detector | Smart shutoff valve |
+|---|---|---|
+| What it does | Alerts you when water touches it | Shuts off the main water |
+| Where it goes | Floor by the water heater, washer, sinks | On the main line after the house shutoff |
+| Catches slow hidden leaks | No | Flow-based models can, by watching for water that never stops |
+| Install | Peel and place, connect to Wi-Fi | Usually a plumber; some models clamp onto the existing valve |
+| Best for | Appliance leaks you can see | Homes left empty, cabins, second homes |
+
+Many homes use both: sensors where leaks start, and a valve that acts when nobody is home. Some insurers offer a discount for a shutoff valve, so ask yours.
 
 ## Where to place spot sensors
 

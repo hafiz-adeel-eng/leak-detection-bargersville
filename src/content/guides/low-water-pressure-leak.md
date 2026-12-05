@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "underground-water-leak-detection", alt: "Water escaping from a cracked buried service line, a common cause of low water pressure throughout a house" }
 related: ["whole-house-repipe-cost", "well-pump-keeps-running", "how-to-find-an-underground-water-leak", "why-is-my-water-bill-so-high", "water-running-sound-in-pipes"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 20
 faqs:
   - q: "What is normal water pressure for a house?"
@@ -96,6 +96,6 @@ On private wells around Trafalgar and Morgantown, low pressure with a pump that 
 
 If the meter test points to the buried line, the town pages for [Greenwood](/service-area/greenwood/water-line-leak-detection/), [Franklin](/service-area/franklin/water-line-leak-detection/) and [Center Grove](/service-area/center-grove/water-line-leak-detection/) explain how that line is traced and repaired locally.
 
-## Get it checked
+## Get the pressure loss traced
 
 Across Bargersville and Johnson County, including [Trafalgar](/service-area/#trafalgar) and [Franklin](/service-area/franklin/) where many homes have long service lines, we find leaks that cause low pressure and mark them for repair. Call us once your meter test shows water is going somewhere it shouldn't.

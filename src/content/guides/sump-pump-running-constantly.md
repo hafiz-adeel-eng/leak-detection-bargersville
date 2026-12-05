@@ -82,6 +82,6 @@ Johnson County's clay soil holds water, and the water table rises in spring and 
 
 Local sewer utilities generally prohibit connecting a sump pump to the sanitary sewer, so the discharge should run outside. If it empties too close to the house on clay soil, the same water can soak back to the foundation and keep the pump cycling.
 
-## Get it checked
+## When a plumbing leak feeds the sump pit
 
 We find the leaks that keep sump pumps running across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Center Grove](/service-area/center-grove/). If your pump is running in dry weather and your meter moves with everything off, call us.

@@ -9,7 +9,7 @@ service: { name: "Professional Leak Detection", url: "/" }
 image: { name: "slab-leak-detection", alt: "Technician listening for a slab leak with an acoustic ground microphone and a frequency display on a tile floor" }
 related: ["slab-leak-repair-cost", "water-line-replacement-cost-indiana", "leak-detection-methods", "how-to-find-a-slab-leak", "how-to-find-a-water-leak-in-your-house"]
 published: 2026-09-25
-updated: 2026-11-25
+updated: 2026-12-05
 order: 4
 path: "/leak-detection-cost/"
 faqs:
@@ -49,9 +49,11 @@ Professional leak detection isn't just a visit. The price covers:
 | **Size and layout of the property** | Longer runs mean more ground to cover. |
 | **Timing** | Evening, weekend or emergency visits can cost more. |
 
-## Our pricing
+## How much does leak detection cost?
 
-Every home is different, so the most accurate way to get a price is to call and describe what you're noticing. We'll tell you what the visit includes before any work starts.
+National cost data puts finding a typical plumbing leak at about **$241 to $292 per leak** ([Homewyse, May 2026](https://www.homewyse.com/services/cost_to_find_plumbing_leak.html)). Expect more when the leak is under a slab, in a long buried line or in a pool, because those need more testing time and equipment, and less when a meter test and one isolation test find it quickly.
+
+For a price on your home, call and describe what you're noticing. We'll tell you what the visit includes before any work starts.
 
 ## Detection cost vs. repair cost
 

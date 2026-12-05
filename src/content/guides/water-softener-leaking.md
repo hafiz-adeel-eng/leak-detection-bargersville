@@ -78,6 +78,6 @@ Water softeners are common across Johnson County because local groundwater is ve
 
 If you are on a private well around Trafalgar or Morgantown, the softener may also be part of an iron filter system, and leaks at those fittings are common after pressure changes from the pump.
 
-## Get help
+## When the softener isn't the leak
 
 We find hidden leaks in utility rooms, basements and slab homes across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Franklin](/service-area/franklin/) and [Trafalgar](/service-area/#trafalgar). If your softener is dry and the floor is still wet, or your meter moves with it in bypass, call us.

@@ -9,7 +9,7 @@ service: { name: "Hidden Water Leak Detection", url: "/services/hidden-water-lea
 image: { name: "hidden-water-leak-detection", alt: "Technician listening for a hidden water leak with an acoustic sensor on a tile floor inside a home" }
 related: ["leak-under-sink", "how-to-shut-off-water-to-house", "water-in-basement-or-crawl-space", "smart-water-leak-detectors", "how-to-choose-a-leak-detection-company", "why-is-my-water-bill-so-high", "how-to-find-a-leak-in-a-wall", "how-to-find-a-slab-leak"]
 published: 2026-09-25
-updated: 2026-11-25
+updated: 2026-12-05
 order: 1
 faqs:
   - q: "How do I know if I have a water leak in my house?"
@@ -27,6 +27,16 @@ faqs:
 A hidden water leak rarely announces itself. It shows up as a water bill that creeps up, a floor that feels warm, or a faint hiss at night. The good news: you can confirm a leak and narrow down where it is in under an hour, with no tools beyond a flashlight and some food coloring.
 
 The U.S. EPA estimates that household leaks waste nearly **10,000 gallons of water a year** in the average home, and that about **1 in 10 homes has leaks wasting 90 gallons or more per day** ([EPA WaterSense](https://www.epa.gov/watersense/fix-leak-week)). Most of those leaks are fixable once you know where they are.
+
+## How to test for a water leak: three quick tests
+
+| Test | How | What it tells you |
+|---|---|---|
+| **Meter test** | Turn off all water, read the meter, wait 1 to 2 hours | Any movement means water is escaping somewhere |
+| **Toilet dye test** | Put food coloring in each tank, wait 15 minutes, don't flush | Color in the bowl means a flapper leak |
+| **Shutoff test** | Close the main shutoff in the house and watch the meter | Still moving: the leak is in the buried line outside. Stopped: it's inside the house |
+
+The steps below walk through each one and what to check next.
 
 ## Step 1: Do the water meter test
 

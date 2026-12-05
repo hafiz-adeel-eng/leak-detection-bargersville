@@ -90,6 +90,6 @@ Frost-free spigots are standard on Johnson County homes because outdoor temperat
 
 Older Franklin and Greenwood homes may still have standard spigots with an inside shutoff valve. Close it and open the outdoor spigot each fall so the short run between them can drain.
 
-## Get it checked
+## When the spigot leak is inside the wall
 
 If water shows up in your basement or wall when the spigot runs, we can find the leak and map the wet area. We serve Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Franklin](/service-area/franklin/).

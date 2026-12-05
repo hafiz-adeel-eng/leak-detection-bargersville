@@ -84,6 +84,10 @@ import PageImage from '../../components/PageImage.astro';
         </ol>
         <p class="note-link">Want the general background? Read <a href="/guides/leak-detection-methods/">how professional leak detection works</a>.</p>
 
+        <h2>Pipe material, septic systems and repair options</h2>
+        <p>Older Johnson County homes often have <b>cast iron</b> drains inside and <b>clay tile</b> sewer laterals outside, which crack and let roots in at the joints. Newer homes use <b>PVC</b>, which fails mostly at joints shifted by settling soil. In slab homes, part of the drain runs under the floor, so a leak there can show up as a wet slab or a smell indoors rather than in the yard. Homes on a <b>septic system</b> have the same lateral, running to the tank instead of the town sewer.</p>
+        <p>When the camera can’t show a crack clearly, a <b>smoke test</b> pushes harmless smoke through the line to see where it escapes, and a <b>water test</b> fills a plugged section to see whether it holds. Once the defect is marked, the repair can be a spot dig at that point or, for a longer damaged run, <b>trenchless lining</b> that cures a new pipe inside the old one without trenching the yard. Any dig needs an <a href="https://indiana811.org/" rel="noopener" target="_blank">Indiana 811</a> locate request at least two full working days ahead.</p>
+
         <h3>What to do before we arrive</h3>
         <ul class="list">
           <li><Icon name="check" /><span>Hold off on showers, laundry and the dishwasher while drains are slow.</span></li>
@@ -91,14 +95,14 @@ import PageImage from '../../components/PageImage.astro';
           <li><Icon name="check" /><span>Find your outdoor cleanout cap if you know where it is; it saves time.</span></li>
         </ul>
 
-        <h2>What affects the cost</h2>
+        <h2>What affects the cost of a sewer inspection</h2>
         <p>An inspection is priced on access (a usable cleanout or not), line length and whether the line must be cleared first. Detection and repair are quoted separately, and we can arrange both through our plumbing partner. See <a href="/leak-detection-cost/">what affects leak detection cost</a>, or call for a quote for your home.</p>
 
         <h2>Sewer line leak detection in {site.city} and nearby towns</h2>
         <p>Sewer inspections are available from our {site.city} base to homes in: {areas.map((a, i) => <>{i > 0 && (i === areas.length - 1 ? ' and ' : ', ')}<a href={locationUrl(a.slug)}>{a.name}</a></>)}.</p>
         <p>Pick your town for local details, or call and ask if you’re nearby. If the problem turns out to be in a buried water line rather than the sewer, see our <a href="/services/underground-water-leak-detection/">underground water leak detection</a> service.</p>
 
-        <h2>Frequently asked questions</h2>
+        <h2>Sewer line leak detection: questions homeowners ask</h2>
         <Faq items={faqs} />
       </article>
 

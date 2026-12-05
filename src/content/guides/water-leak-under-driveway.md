@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "hero", alt: "Technician listening with a ground microphone along a buried water line near a driveway to locate a leak" }
 related: ["how-to-find-an-underground-water-leak", "water-line-replacement-cost-indiana", "how-to-find-a-sprinkler-leak"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 25
 faqs:
   - q: "Why is water coming up through my driveway?"
@@ -85,7 +85,7 @@ Before any concrete is cut or dug, Indiana 811 must be called at least two full 
 
 Under a driveway in Greenwood, Franklin or Center Grove? The town pages for [Greenwood water line leaks](/service-area/greenwood/water-line-leak-detection/), [Franklin water line leaks](/service-area/franklin/water-line-leak-detection/) and [Center Grove water line leaks](/service-area/center-grove/water-line-leak-detection/) cover who owns which part of the line and how it is repaired.
 
-## Don't wait
+## Why a driveway leak shouldn't wait
 
 A leak under a driveway runs 24 hours a day, adds to your water bill, and slowly erodes what's holding the concrete up. A freeze makes it worse: water in the base expands, and ice on the driveway surface becomes a slip hazard.
 

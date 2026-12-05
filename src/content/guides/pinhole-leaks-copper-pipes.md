@@ -92,6 +92,6 @@ Copper is the common supply pipe in Johnson County homes built from the 1960s th
 
 Water chemistry varies between Indiana American Water, the Bargersville utility, Whiteland Water Works and Citizens Water, and it can change when a utility adjusts treatment. If you get a second pinhole within a year or two, ask your utility for its latest water quality report and have a plumber look at pipe condition before deciding between spot repairs and a repipe.
 
-## Get it found
+## Get a hidden pinhole found
 
 We find pinhole leaks in walls and under slabs across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Franklin](/service-area/franklin/), and mark them for repair.

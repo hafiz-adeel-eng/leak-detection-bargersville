@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "underground-water-leak-detection", alt: "Exposed buried water service line leaking in a yard, pinpointed before any trench was dug" }
 related: ["whole-house-repipe-cost", "how-to-find-an-underground-water-leak", "water-leak-under-driveway", "low-water-pressure-leak"]
 published: 2026-09-27
-updated: 2026-11-25
+updated: 2026-12-05
 order: 23
 faqs:
   - q: "How much does it cost to replace a water line from the meter to the house?"

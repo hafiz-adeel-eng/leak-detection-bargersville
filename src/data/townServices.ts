@@ -766,7 +766,8 @@ const TITLE: Record<string, string> = {
 
 function merge(d: TownServicePage, r: TownServicePage): TownServicePage {
   const self = townServiceUrl(d);
-  const seenQ = new Set<string>();
+  // These repair-page questions repeat a section the merged page already has (the lead line program).
+  const seenQ = new Set<string>(['Does Indiana American Water replace lead service lines?', 'Does Indiana American Water pay to replace lead lines?']);
   const faqs = [...d.faqs, ...r.faqs].filter((f) => (seenQ.has(f.q) ? false : (seenQ.add(f.q), true)));
   const guides = [...new Set([...d.guides, ...r.guides])];
   return {

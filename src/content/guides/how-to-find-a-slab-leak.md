@@ -9,7 +9,7 @@ service: { name: "Slab Leak Detection", url: "/services/slab-leak-detection/" }
 image: { name: "slab-leak-detection", alt: "Technician listening for a slab leak with an acoustic ground microphone while a tablet displays the leak's sound frequency" }
 related: ["pinhole-leaks-copper-pipes", "slab-leak-repair-cost", "water-running-sound-in-pipes", "water-heater-leaking", "is-leak-detection-worth-it", "how-to-find-a-water-leak-in-your-house", "leak-detection-methods", "leak-detection-cost"]
 published: 2026-09-25
-updated: 2026-11-25
+updated: 2026-12-05
 order: 5
 faqs:
   - q: "What are the first signs of a slab leak?"
