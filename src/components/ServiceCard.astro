@@ -8,7 +8,8 @@ interface Props { service: Service; base?: string; compact?: boolean }
 const { service, base = '/services/', compact = false } = Astro.props;
 // A base ending in '#' links to a section of one page (the plumbing services all live on /plumbing/).
 const href = base.endsWith('#') ? `${base}${service.slug}` : `${base}${service.slug}/`;
-const photo = image(`${service.slug}-card`);
+// Leak services have their own card photo; plumbing services use the photo from their section on /plumbing/.
+const photo = image(`${service.slug}-card`) ?? image(`${service.slug}-in-bargersville`);
 ---
 <a class="card" href={href}>
   <div class={photo ? 'card-media' : 'card-media placeholder'}>
