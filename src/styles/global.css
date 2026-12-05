@@ -1,14 +1,14 @@
 /* Metric-matched fallback so text does not shift when Manrope loads (CLS) */
 @font-face { font-family: "Manrope Fallback"; src: local("Arial"), local("Helvetica"); size-adjust: 104%; ascent-override: 102.5%; descent-override: 28.8%; line-gap-override: 0%; }
-/* Ivory + sand sections with navy text and antique-gold accents;
+/* Pale sky-blue sections (water) with navy text and antique-gold accents;
    .dark scopes (header, hero, steps band, CTA, footer) switch to navy. */
 :root {
   color-scheme: light;
-  --bg: #F8F4EC;
-  --bg-2: #EFE6D5;
-  --surface: #FFFDF8;
-  --surface-2: #FBF6EC;
-  --line: #E2D6BF;
+  --bg: #EDF6FC;
+  --bg-2: #DCEEF9;
+  --surface: #FFFFFF;
+  --surface-2: #F4FAFE;
+  --line: #C8E0EF;
   --text: #0B2240;
   --text-2: #3A4A62;
   --muted: #5A6275;
@@ -605,7 +605,7 @@ p { margin: 0; }
 }
 
 /* ===== What is leak detection ===== */
-.whatis { background: linear-gradient(180deg, var(--bg) 0%, #F4EEE2 100%); }
+.whatis { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%); }
 .whatis-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
 @media (max-width: 920px) { .whatis-grid { grid-template-columns: 1fr; } }
 .whatis-copy { display: grid; gap: 18px; justify-items: start; }
@@ -620,7 +620,7 @@ p { margin: 0; }
 .ws-ico svg { width: 20px; height: 20px; }
 .whatis-steps b { display: block; color: var(--text); font-size: 15.5px; }
 .whatis-steps span:not(.ws-ico) { font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
-.whatis-note { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 14px 16px; border-radius: 14px; background: var(--aqua-soft); border: 1px dashed rgba(122,90,0,.45); }
+.whatis-note { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 14px 16px; border-radius: 14px; background: var(--surface); border: 1px dashed rgba(122,90,0,.45); }
 .wn-ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: #0B2240; color: #FFEDB3; }
 .wn-ico svg { width: 18px; height: 18px; }
 .whatis-note p { margin: 0; font-size: 15px; color: var(--text-2); }
@@ -660,7 +660,7 @@ p { margin: 0; }
 
 /* ===== Brand logo ===== */
 /* Logo is a CSS background so the first <img> on each page is the page's own keyword image. */
-.logo-mark { display: block; box-sizing: border-box; width: 54px; height: 54px; flex: none; padding: 4px; border-radius: 50%; background-image: url(/images/logo-128.webp), radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F8F4EC 70%, #EFE6D5 100%); background-size: contain, auto; background-repeat: no-repeat; background-position: center; background-origin: content-box, border-box; border: 2px solid #FFE08A; box-shadow: 0 0 0 3px rgba(255,224,138,.18), 0 6px 16px -6px rgba(0,0,0,.55); }
+.logo-mark { display: block; box-sizing: border-box; width: 54px; height: 54px; flex: none; padding: 4px; border-radius: 50%; background-image: url(/images/logo-128.webp), radial-gradient(circle at 50% 40%, #FFFFFF 0%, #EDF6FC 70%, #DCEEF9 100%); background-size: contain, auto; background-repeat: no-repeat; background-position: center; background-origin: content-box, border-box; border: 2px solid #FFE08A; box-shadow: 0 0 0 3px rgba(255,224,138,.18), 0 6px 16px -6px rgba(0,0,0,.55); }
 @media (max-width: 520px) { .logo-mark { width: 46px; height: 46px; padding: 3px; } }
 .site-footer .logo-mark { width: 64px; height: 64px; padding: 5px; }
 
