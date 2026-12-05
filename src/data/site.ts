@@ -352,9 +352,9 @@ export const services: Service[] = [
     name: 'Irrigation Leak Detection',
     icon: 'sprinkler',
     short: 'Soggy lawn spots and weak zones, traced to the broken head, valve or buried line.',
-    title: 'Irrigation Leak Detection in Bargersville, IN | Sprinklers',
-    description: 'Irrigation leak detection in Bargersville: soggy spots, a weak zone or a summer bill spike? We test each sprinkler zone, check valves and trace buried lines.',
-    h1: 'Irrigation Leak Detection in Bargersville, IN (Sprinklers)',
+    title: 'Sprinkler & Irrigation Leak Detection in Bargersville, IN',
+    description: 'Irrigation leak detection in Bargersville for sprinklers: soggy spots, a weak zone or a bill spike? We test each zone, check valves and trace buried lines.',
+    h1: 'Sprinkler & Irrigation Leak Detection in Bargersville, IN',
     answer: 'Irrigation leak detection in Bargersville tracks down the sprinkler leak before anyone digs. An irrigation leak is usually a cracked line, a broken head or a valve that won’t close. We test the always-pressurized mainline separately from each zone, check the valves and backflow preventer, then trace the buried line with acoustic equipment to mark the break, so only one small spot of lawn is dug up.',
     whatIs: {
       h2: 'Mainline or zone? Why it matters',
