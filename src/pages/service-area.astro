@@ -7,6 +7,7 @@ import CtaBand from '../components/CtaBand.astro';
 import { site, services, areas } from '../data/site';
 import { locations, locationUrl, hubOnly } from '../data/locations';
 import { md } from '../data/md';
+import { sectionImage } from '../data/images';
 
 const areaList = {
   '@type': 'ItemList',
@@ -70,6 +71,7 @@ import PageImage from '../components/PageImage.astro';
       {hubTowns.map((l) => (
         <section class="hub-town" id={l.slug}>
           <h2>Leak detection in {l.name}, IN</h2>
+          {(() => { const img = sectionImage(`leak-detection-in-${l.slug}`); return img && <img class="hub-img" src={img.src} alt={img.alt} width="1200" height="675" loading="lazy" decoding="async" />; })()}
           <p class="small">ZIP {l.zips.join(', ')} · {l.facts.find((f) => f.label === 'Water provider')?.value}</p>
           {l.intro.map((t) => <p set:html={md(t)} />)}
           <h3>{l.homes.h2}</h3>
@@ -106,4 +108,5 @@ import PageImage from '../components/PageImage.astro';
   .hub-towns { gap: 48px; }
   .hub-town { display: grid; gap: 14px; scroll-margin-top: 90px; }
   .hub-town h3 { font-size: 19px; margin-top: 8px; }
+  .hub-img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); }
 </style>

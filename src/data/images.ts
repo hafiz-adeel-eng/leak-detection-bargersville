@@ -45,3 +45,23 @@ export const baseAlt: Record<string, string> = {
   'irrigation-leak-detection': 'technician using an acoustic detector beside an exposed sprinkler line leaking at a fitting',
 };
 export const pageBaseAlt = (path: string) => baseAlt[kwMap[path]?.base ?? 'hero'] ?? baseAlt.hero;
+
+// Photos for sections that live inside a hub page (plumbing services on /plumbing/, small towns on
+// /service-area/). Each was cropped from one of the base photos, so its alt text is that photo's description.
+const sectionBase: Record<string, string> = {
+  'water-heater-repair-in-bargersville': 'hidden-water-leak-detection',
+  'drain-cleaning-in-bargersville': 'hidden-water-leak-detection',
+  'sewer-line-repair-in-bargersville': 'underground-water-leak-detection',
+  'pipe-repair-in-bargersville': 'thermal-imaging-inspection',
+  'emergency-plumber-in-bargersville': 'hidden-water-leak-detection',
+  'leak-detection-in-trafalgar': 'hero',
+  'leak-detection-in-morgantown': 'underground-water-leak-detection',
+  'leak-detection-in-nineveh': 'irrigation-leak-detection',
+  'leak-detection-in-southport': 'thermal-imaging-inspection',
+};
+export function sectionImage(name: string): { src: string; alt: string } | null {
+  const src = image(name);
+  if (!src) return null;
+  const d = baseAlt[sectionBase[name] ?? 'hero'];
+  return { src, alt: d.charAt(0).toUpperCase() + d.slice(1) };
+}
