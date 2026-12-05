@@ -94,6 +94,8 @@ Pressure differs across the county because utilities and elevations differ. Home
 
 On private wells around Trafalgar and Morgantown, low pressure with a pump that runs longer than usual is a classic sign of a leak between the well and the house, especially on long plastic lines.
 
+If the meter test points to the buried line, the town pages for [Greenwood](/service-area/greenwood/water-line-leak-detection/), [Franklin](/service-area/franklin/water-line-leak-detection/) and [Center Grove](/service-area/center-grove/water-line-leak-detection/) explain how that line is traced and repaired locally.
+
 ## Get it checked
 
 Across Bargersville and Johnson County, including [Trafalgar](/service-area/#trafalgar) and [Franklin](/service-area/franklin/) where many homes have long service lines, we find leaks that cause low pressure and mark them for repair. Call us once your meter test shows water is going somewhere it shouldn't.

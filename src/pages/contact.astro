@@ -7,7 +7,7 @@ import PageImage from '../components/PageImage.astro';
 ---
 <Base
   title={`Contact ${site.name} | Call to Schedule`}
-  description={`Contact ${site.name}: call ${site.phone} for leak detection in ${site.city} and ${site.county}, IN: slab, water line, wall and pool leaks.`}
+  description={`Have a leak question? Contact ${site.name} at ${site.phone} about slab, water line, wall or pool leaks in ${site.city} and ${site.county}, IN.`}
   breadcrumbs={[{ name: 'Contact', url: '/contact/' }]}
   schema={[{ '@type': 'ContactPage', '@id': `${site.url}/contact/#webpage`, url: `${site.url}/contact/`, name: `Contact ${site.name}`, about: { '@id': `${site.url}/#business` } }]}
 >
@@ -15,7 +15,7 @@ import PageImage from '../components/PageImage.astro';
     <div class="container">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Contact</span></nav>
       <h1>Contact {site.name}</h1>
-      <p class="answer">Contact {site.name} by phone: it’s the fastest way to reach us. Tell us what you’re noticing and where you are, and we’ll set up a time to find the leak.</p>
+      <p class="answer">Phone is the fastest way to contact us. Tell us what you’re noticing and where you are, and we’ll set up a time to find the leak. Have a question first? The <a href="/faq/">leak detection FAQ</a> covers visits, shutoffs, insurance and repairs.</p>
       <div class="ctas">
         <a class="btn btn-primary call-big" href={`tel:${site.phoneHref}`}><Icon name="phone" />Call {site.phone}</a>
       </div>

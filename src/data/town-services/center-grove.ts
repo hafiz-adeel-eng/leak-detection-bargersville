@@ -14,9 +14,9 @@ export const centerGrovePages: TownServicePage[] = [
     image: 'slab-leak-detection',
     imageAlt: 'Acoustic sensor on a tiled slab floor in a newer suburban home',
     title: 'Slab Leak Detection in Center Grove, IN | PEX & Copper',
-    description: 'Slab leak detection in Center Grove and White River Township: copper or PEX lines under the slab, found with acoustic, thermal and tracer gas testing.',
+    description: 'Copper or PEX under the floor changes the search. Slab leak detection in Center Grove uses acoustic, thermal and tracer gas tests, then repair at the mark.',
     h1: 'Slab Leak Detection in Center Grove, IN',
-    answer: 'Slab leak detection in Center Grove depends on what pipe runs under the floor. Most Center Grove homes were built on concrete slabs over the last few decades, with copper or PEX water lines underneath. Copper leaks are usually loud enough to hear through the floor; PEX leaks are often quiet, so we add thermal imaging and tracer gas. Either way, we isolate the line, prove it’s leaking with a pressure test and mark the spot on your floor, without breaking anything to search.',
+    answer: 'Finding a slab leak in Center Grove depends on what pipe runs under the floor. Most Center Grove homes were built on concrete slabs over the last few decades, with copper or PEX water lines underneath. Copper leaks are usually loud enough to hear through the floor; PEX leaks are often quiet, so we add thermal imaging and tracer gas. Either way, we isolate the line, prove it’s leaking with a pressure test and mark the spot on your floor, without breaking anything to search.',
     primaryKeyword: 'slab leak detection center grove',
     secondaryKeywords: ['slab leak center grove indiana', 'white river township slab leak', 'pex slab leak', 'leak under slab greenwood 46143', 'slab leak signs'],
     glance: [
@@ -170,9 +170,9 @@ export const centerGrovePages: TownServicePage[] = [
     image: 'underground-water-leak-detection',
     imageAlt: 'Tracer gas sensor moved over a lawn above a plastic water service line',
     title: 'Water Line Leak Detection in Center Grove, IN',
-    description: 'Water line leak detection in Center Grove, IN: a wet yard or a meter that keeps turning. Plastic service lines found with tracer gas and marked for one dig.',
+    description: 'Plastic service lines barely carry sound, so water line leak detection in Center Grove, IN uses tracer gas to mark the leak for one small dig and repair.',
     h1: 'Water Line Leak Detection in Center Grove, IN',
-    answer: 'Water line leak detection in Center Grove usually calls for tracer gas. Most Center Grove homes have a plastic (PE) water service line from the curb to the house, and plastic carries very little sound. That’s why yard leaks here are often missed by listening alone. We confirm the leak with your meter, rule out the sprinklers, trace the line and use tracer gas, a safe hydrogen mix that rises through the soil at the leak, to mark the exact spot.',
+    answer: 'Finding a water line leak in Center Grove usually calls for tracer gas. Most Center Grove homes have a plastic (PE) water service line from the curb to the house, and plastic carries very little sound. That’s why yard leaks here are often missed by listening alone. We confirm the leak with your meter, rule out the sprinklers, trace the line and use tracer gas, a safe hydrogen mix that rises through the soil at the leak, to mark the exact spot.',
     primaryKeyword: 'water line leak detection center grove',
     secondaryKeywords: ['underground water leak center grove', 'water service line leak white river township', 'tracer gas leak detection', 'plastic water line leak', 'yard water leak greenwood 46143'],
     glance: [

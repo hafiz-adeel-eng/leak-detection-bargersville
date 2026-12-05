@@ -72,6 +72,8 @@ A large share of the slab homes around Bargersville, Greenwood and Whiteland wer
 
 Policies sold in Indiana differ on slab coverage. Some add a limited endorsement for access and tear-out; others exclude continuous seepage. If you disagree with a decision, the Indiana Department of Insurance takes consumer complaints.
 
+A detection report helps the claim in any town. The local pages for [Greenwood](/service-area/greenwood/slab-leak-detection/), [Franklin](/service-area/franklin/slab-leak-detection/) and [Center Grove](/service-area/center-grove/slab-leak-detection/) explain what the report shows and how the repair is done there.
+
 ## Get your slab leak documented
 
 We locate slab leaks across Bargersville and Johnson County without breaking the floor to search, and document the location with photos and readings you can share with your insurer. Call to describe what you're noticing.

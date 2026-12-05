@@ -25,7 +25,7 @@ const faqs = homeFaqs;
 ---
 <Base
   title="Water Leak Detection in Bargersville, IN | Slab & Line Leaks"
-  description="Leak detection in Bargersville, IN: our service locates water leaks under slabs, inside walls, in yards and pools, without tearing things up. Call today."
+  description="Water bill jumped or the meter won’t stop? We handle leak detection in Bargersville, IN: slabs, walls, yards and pools, pinpointed before anything is opened."
   faqs={faqs}
   preload={{ href: '/images/leak-detection-in-bargersville.webp', srcset: '/images/leak-detection-in-bargersville-640.webp 640w, /images/leak-detection-in-bargersville-900.webp 900w, /images/leak-detection-in-bargersville.webp 1600w', sizes: '100vw' }}
 >
@@ -34,8 +34,8 @@ const faqs = homeFaqs;
   <div class="trust">
     <div class="container trust-grid">
       <div><b>Marked</b><span>Exact spot flagged before any repair</span></div>
-      <div><b>{site.claims.sameDay ? 'Same day' : 'Local'}</b><span>{site.claims.sameDay ? 'Appointments across ' : 'Team based in '}{site.claims.sameDay ? site.county : site.city}</span></div>
-      <div><b>0</b><span>Unnecessary holes dug</span></div>
+      <div><b>{site.claims.sameDay ? 'Same day' : 'Local'}</b><span>{site.claims.sameDay ? 'Appointments across ' : 'Serving '}{site.claims.sameDay ? site.county : `${site.city} & ${site.county}`}</span></div>
+      <div><b>1 opening</b><span>Made only at the marked spot</span></div>
       <div><b>1 report</b><span>Photos + readings for your insurer</span></div>
     </div>
   </div>
@@ -78,6 +78,33 @@ const faqs = homeFaqs;
           <a class="signs-btn" href="/guides/how-to-find-a-water-leak-in-your-house/">Check for a leak yourself<Icon name="arrow" /></a>
         </div>
       </aside>
+    </div>
+  </section>
+
+  <section class="section" id="bargersville">
+    <div class="container bv-grid">
+      <div class="prose">
+        <span class="eyebrow">Bargersville, IN 46106</span>
+        <h2>Finding a leak in a Bargersville home: what’s different here</h2>
+        <p>Inside town limits, water comes from the <a href="https://bargersville.in.gov/services/utilities/water/" rel="noopener" target="_blank">Town of Bargersville water utility</a>, which also serves parts of the Greenwood, Franklin and Center Grove areas. The meter usually sits in a pit near the street under a round metal lid. The utility is responsible up to its shutoff near the curb; the buried line from there to your house is yours, so a leak on that stretch is the homeowner’s to find and fix.</p>
+        <p>Many subdivisions around Bargersville built since the 1990s put the house on a concrete slab with the water lines in the gravel underneath, which is why <a href="/services/slab-leak-detection/">slab leak detection</a> is one of the most common calls here. Single-story ranches usually have an attic that makes rerouting a failed hot-water line straightforward, so a slab leak rarely means breaking up the whole floor.</p>
+        <p>Johnson County sits on glacial clay that holds water instead of draining it, and service lines are buried below the central Indiana frost depth of roughly 30 to 36 inches. Together that means water from a broken line often surfaces several feet from the break, or not at all, which is why an <a href="/services/underground-water-leak-detection/">underground water leak</a> is traced and pinpointed before anyone digs. Any digging needs an <a href="https://indiana811.org/" rel="noopener" target="_blank">Indiana 811</a> locate request at least two full working days ahead.</p>
+        <p>Outside town, some rural homes are on private wells, where the clue is a pump that cycles on with no water in use rather than a moving meter. See <a href="/guides/well-pump-keeps-running/">well pump keeps running</a>.</p>
+        <p>Nearby, the town pages cover local homes in more detail: <a href="/service-area/greenwood/slab-leak-detection/">slab leak detection in Greenwood</a>, <a href="/service-area/franklin/water-line-leak-detection/">water line leak detection in Franklin</a> and <a href="/service-area/center-grove/slab-leak-detection/">slab leak detection in Center Grove</a>.</p>
+      </div>
+      <table class="facts bv-facts">
+        <caption class="sr-only">Bargersville water and soil facts</caption>
+        <tbody>
+          <tr><th scope="row">ZIP code</th><td>46106</td></tr>
+          <tr><th scope="row">Water in town</th><td>Town of Bargersville water utility</td></tr>
+          <tr><th scope="row">Outside town</th><td>Some homes on private wells</td></tr>
+          <tr><th scope="row">Meter</th><td>Usually a pit near the street</td></tr>
+          <tr><th scope="row">Your part of the line</th><td>From the curb shutoff to the house</td></tr>
+          <tr><th scope="row">Soil</th><td>Glacial clay that drains slowly</td></tr>
+          <tr><th scope="row">Frost depth</th><td>About 30 to 36 inches</td></tr>
+          <tr><th scope="row">Before digging</th><td>Indiana 811, two full working days’ notice</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -151,7 +178,7 @@ const faqs = homeFaqs;
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Service area</span>
-        <h2>Leak detection in {site.city}, {site.county} and nearby towns</h2>
+        <h2>Towns we serve around {site.city}</h2>
         <p>Pick your town for local leak detection details, or call and ask if you’re nearby.</p>
       </div>
       <div class="chips">
@@ -173,3 +200,9 @@ const faqs = homeFaqs;
 
   <CtaBand />
 </Base>
+
+<style>
+  .bv-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .bv-facts { position: sticky; top: 96px; }
+  @media (max-width: 900px) { .bv-grid { grid-template-columns: minmax(0, 1fr); } .bv-facts { position: static; } }
+</style>

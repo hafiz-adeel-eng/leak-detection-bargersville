@@ -14,9 +14,9 @@ export const franklinPages: TownServicePage[] = [
     image: 'slab-leak-detection',
     imageAlt: 'Technician with headphones listening to a tile floor for the sound of a slab leak',
     title: 'Slab Leak Detection in Franklin, IN | No Floor Tear-Up',
-    description: 'Slab leak detection in Franklin, IN (46131): warm floors, a meter that keeps turning or water heard under the floor. We find the leak and mark it.',
+    description: 'Water heard under the floor of a Franklin slab home or addition? Slab leak detection in Franklin, IN finds and marks the leak; reroute or spot repair follows.',
     h1: 'Slab Leak Detection in Franklin, IN',
-    answer: 'Slab leak detection in Franklin works differently than in the newer suburbs. In Franklin, slab leaks mostly turn up in homes built on concrete from the 1960s on, in additions and enclosed porches on older houses, and in the newer subdivisions on the edges of town. We confirm the leak at your meter, split the hot and cold sides, pressure-test the suspect line and then pinpoint it through the floor with acoustic equipment and a thermal camera. The spot is marked so the repair is one small opening.',
+    answer: 'Slab leaks in Franklin turn up differently than in the newer suburbs. In Franklin, slab leaks mostly turn up in homes built on concrete from the 1960s on, in additions and enclosed porches on older houses, and in the newer subdivisions on the edges of town. We confirm the leak at your meter, split the hot and cold sides, pressure-test the suspect line and then pinpoint it through the floor with acoustic equipment and a thermal camera. The spot is marked so the repair is one small opening.',
     primaryKeyword: 'slab leak detection franklin in',
     secondaryKeywords: ['slab leak franklin indiana', 'leak under slab franklin', 'warm spot on floor leak', 'slab leak signs', 'franklin in slab leak'],
     glance: [
@@ -182,9 +182,9 @@ export const franklinPages: TownServicePage[] = [
     image: 'underground-water-leak-detection',
     imageAlt: 'Ground microphone placed on a lawn over a buried water service line',
     title: 'Water Line Leak Detection in Franklin, IN | Meter to House',
-    description: 'Water line leak detection in Franklin, IN: a wet yard, low pressure or a meter that turns with the house shut off. We trace the line and mark the leak.',
+    description: 'Old lots often mean long or galvanized service lines. Water line leak detection in Franklin, IN traces the line, marks the leak and weighs repair or replace.',
     h1: 'Water Line Leak Detection in Franklin, IN',
-    answer: 'Water line leak detection in Franklin covers the buried pipe from the curb to the house. The water service line is the buried pipe from the utility’s shutoff near your curb to the house, and in Franklin it’s the homeowner’s to repair. On older lots those lines can be long, old and made of galvanized steel or copper. We confirm the leak is outside with your meter and main shutoff, trace the pipe’s route, and pinpoint the break with a ground microphone or tracer gas, so only one hole is dug.',
+    answer: 'A water line leak in Franklin is in the buried pipe from the curb to the house. The water service line is the buried pipe from the utility’s shutoff near your curb to the house, and in Franklin it’s the homeowner’s to repair. On older lots those lines can be long, old and made of galvanized steel or copper. We confirm the leak is outside with your meter and main shutoff, trace the pipe’s route, and pinpoint the break with a ground microphone or tracer gas, so only one hole is dug.',
     primaryKeyword: 'water line leak detection franklin in',
     secondaryKeywords: ['underground water leak franklin indiana', 'main water line leak franklin', 'water service line leak', 'yard leak detection', 'leak between meter and house franklin'],
     glance: [

@@ -86,6 +86,8 @@ Two local factors move the price most. First, the floor: tile and hardwood laid 
 
 Clay soil under local slabs also matters. If a leak has run for months, the soil can soften or wash out, and a contractor may need to compact or fill it before closing the floor. Ask whether that is included in the quote.
 
+For how the repair is usually handled in a specific town, including floor types and reroute routes, see the pages for [slab leak repair in Greenwood](/service-area/greenwood/slab-leak-detection/), [Franklin](/service-area/franklin/slab-leak-detection/) and [Center Grove](/service-area/center-grove/slab-leak-detection/).
+
 ## Get it located
 
 We pinpoint slab leaks across Bargersville and Johnson County, including [Greenwood](/service-area/greenwood/), [Center Grove](/service-area/center-grove/) and [Whiteland](/service-area/whiteland/), so your plumber can quote an accurate, minimal repair.

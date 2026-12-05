@@ -1,8 +1,8 @@
 ---
 title: "How to Find a Slab Leak: Signs, Tests & Next Steps"
-description: "How to find a slab leak: warm floors, a running meter or water sounds under the floor, how to test for one, and how it is pinpointed without breaking concrete."
+description: "Warm floors, a running meter or water sounds under the floor? How to find a slab leak with home tests, and how pros pinpoint it without breaking concrete."
 h1: "How to Find a Slab Leak"
-quickAnswer: "Here’s how to find a slab leak. Signs of a slab leak include warm spots on the floor, the sound of running water with everything off, a water meter that keeps moving, and a sudden jump in your water bill. Confirm it with a meter test, then close the water heater inlet to see whether it's a hot or cold line. Finding the exact spot under concrete takes professional acoustic, thermal or tracer gas equipment."
+quickAnswer: "Signs of a slab leak include warm spots on the floor, the sound of running water with everything off, a water meter that keeps moving, and a sudden jump in your water bill. Confirm it with a meter test, then close the water heater inlet to see whether it's a hot or cold line. Finding the exact spot under concrete takes professional acoustic, thermal or tracer gas equipment."
 primaryKeyword: "finding a slab leak"
 secondaryKeywords: ["signs of a slab leak", "find leak under slab", "detecting water leak under slab", "hot water slab leak", "water leak under concrete slab", "find water leak under concrete floor", "slab leak detection"]
 service: { name: "Slab Leak Detection", url: "/services/slab-leak-detection/" }
@@ -98,6 +98,8 @@ The common repairs are a **spot repair** at the marked spot, a **reroute** that 
 Many subdivisions built around Bargersville, Whiteland and Greenwood since the 1990s put the house on a concrete slab, with the water lines laid in the gravel beneath it. Johnson County's clay soil shrinks in dry summers and swells when wet, and that movement can rub a pipe against rebar or gravel until it wears through.
 
 Hot-water lines fail first more often than cold, so a warm spot on tile or a hot water heater that runs constantly is a stronger clue than a high bill alone. Before calling anyone, close the main valve and watch the meter in the pit near the street: if it stops, the leak is inside the house, which is where slab leaks live.
+
+Each town's slab homes are a little different. See [slab leak detection in Greenwood](/service-area/greenwood/slab-leak-detection/) for 1990s and newer slab subdivisions, [slab leak detection in Franklin](/service-area/franklin/slab-leak-detection/) for older homes and additions, and [slab leak detection in Center Grove](/service-area/center-grove/slab-leak-detection/) for PEX and copper under newer floors.
 
 ## Get your slab leak located
 

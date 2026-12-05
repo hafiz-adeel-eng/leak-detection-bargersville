@@ -1,8 +1,8 @@
 ---
 title: "How to Find a Sprinkler Leak: Zone-by-Zone Checks"
-description: "How to find a sprinkler leak: soggy spots, a weak zone or a meter running with sprinklers off. Check zone by zone and tell a mainline leak from a lateral."
+description: "Soggy spots or a weak zone? Here is how to find a sprinkler leak zone by zone, and how to tell a mainline leak from a lateral with one meter test."
 h1: "How to Find a Sprinkler Leak in Your Irrigation System"
-quickAnswer: "Here’s how to find a sprinkler leak. Run each zone one at a time and look for soggy spots, bubbling soil, weak heads or water at the valve box. If the water meter moves while the sprinklers are off, the leak is in the always-pressurized mainline or a valve. If it only leaks while a zone runs, the break is in that zone's lateral line or a head."
+quickAnswer: "Run each zone one at a time and look for soggy spots, bubbling soil, weak heads or water at the valve box. If the water meter moves while the sprinklers are off, the leak is in the always-pressurized mainline or a valve. If it only leaks while a zone runs, the break is in that zone's lateral line or a head."
 primaryKeyword: "how to find a leak in sprinkler system"
 secondaryKeywords: ["how to find an irrigation leak", "find leak in irrigation system", "finding sprinkler leaks", "how to find a sprinkler line leak", "find sprinkler leak underground", "how to find leaks in your lawn sprinkler system", "sprinkler leak detection"]
 service: { name: "Irrigation Leak Detection", url: "/services/irrigation-leak-detection/" }

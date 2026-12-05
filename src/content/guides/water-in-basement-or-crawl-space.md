@@ -65,7 +65,7 @@ For damp walls or floors, tape a 12-inch square of aluminum foil tightly to the 
 
 - **Look up.** Water from a pipe often runs along a joist, beam or duct before it drips, so the puddle may be several feet from the leak.
 - **Check the usual suspects:** the water heater and its fittings, washer hoses, the laundry sink, the pressure tank on a well system, the main line where it enters, and any outside faucet lines.
-- **Check the sump pit.** A pump that runs when it hasn't rained can mean groundwater, or a leak feeding the pit.
+- **Check the sump pit.** A pump that runs when it hasn't rained can mean groundwater, or a leak feeding the pit. See [sump pump running constantly](/guides/sump-pump-running-constantly/).
 - **In a crawl space,** look for wet insulation, puddles under pipes, sagging vapor barrier holding water, and a musty smell. Cold pipes in crawl spaces are also the first to crack in a hard freeze; see [frozen pipe leaks](/guides/frozen-pipe-leaks/).
 
 ## Why it matters
