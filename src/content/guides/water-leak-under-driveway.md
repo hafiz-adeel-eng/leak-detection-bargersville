@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "hero", alt: "Technician listening with a ground microphone along a buried water line near a driveway to locate a leak" }
 related: ["how-to-find-an-underground-water-leak", "water-line-replacement-cost-indiana", "how-to-find-a-sprinkler-leak"]
 published: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-22
 order: 25
 faqs:
   - q: "Why is water coming up through my driveway?"
@@ -57,6 +57,8 @@ Driveways often sit right on top of the water service line, and sometimes an irr
 - **If the meter stops with the house shutoff closed,** the leak is inside the house, and the wet driveway may have another cause.
 
 If the leak looks like it's at the meter or on the street side, call your water utility first. In most Johnson County communities the utility owns the line up to the meter and the homeowner owns the rest.
+
+Not sure where the service line runs under the concrete? See [how to find your water line in the yard](/guides/how-to-find-water-line-in-yard/).
 
 ## Step 3: Pinpoint it before cutting concrete
 

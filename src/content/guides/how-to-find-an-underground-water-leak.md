@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "hero", alt: "technician with headphones listening for a buried water line leak with an acoustic ground microphone on a front lawn" }
 related: ["water-line-replacement-cost-indiana", "water-leak-under-driveway", "low-water-pressure-leak", "how-to-find-a-sprinkler-leak", "leak-detection-methods", "how-to-find-a-water-leak-in-your-house", "why-is-my-water-bill-so-high"]
 published: 2026-09-25
-updated: 2026-11-27
+updated: 2026-12-22
 order: 6
 faqs:
   - q: "How do you find a water leak underground?"
@@ -114,7 +114,7 @@ Ways to work out the path:
 - **Use a pipe locator.** On metal pipe, a transmitter clamped to the line sends a signal you can follow from the surface. Plastic pipe needs a tracer wire (if one was buried with it) or a sonde pushed into the line.
 - **Call 811 before any digging.** Indiana 811 marks gas, electric and cable lines, not your private water line, but you need those marks before a single shovel goes in.
 
-Ground penetrating radar can also show where a pipe runs. It is a location tool first, not a leak finder.
+Ground penetrating radar can also show where a pipe runs. It is a location tool first, not a leak finder. For the full method, by pipe material, see [how to find your water line in the yard](/guides/how-to-find-water-line-in-yard/).
 
 ## Step 5: Walk the line and read the ground
 
