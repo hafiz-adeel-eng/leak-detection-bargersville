@@ -9,7 +9,7 @@ service: { name: "Underground Water Leak Detection", url: "/services/underground
 image: { name: "underground-water-leak-detection", alt: "Exposed buried water service line leaking in a yard, pinpointed before any trench was dug" }
 related: ["whole-house-repipe-cost", "how-to-find-an-underground-water-leak", "water-leak-under-driveway", "low-water-pressure-leak"]
 published: 2026-09-27
-updated: 2026-12-05
+updated: 2026-12-22
 order: 23
 faqs:
   - q: "How much does it cost to replace a water line from the meter to the house?"
@@ -91,6 +91,8 @@ Lot size is the biggest local factor. A typical subdivision home in Greenwood or
 Trenchless methods suit lines under driveways, mature trees or landscaping that is expensive to replace. Every option starts with an Indiana 811 locate at least two working days before digging.
 
 Line material and the utility's rules differ by town. See [water line leak detection in Greenwood](/service-area/greenwood/water-line-leak-detection/), [in Franklin](/service-area/franklin/water-line-leak-detection/), where older galvanized lines are common, and [in Center Grove](/service-area/center-grove/water-line-leak-detection/), where plastic lines call for tracer gas.
+
+Before a replacement is quoted, it helps to know the line's route and depth; see [how to find your water line in the yard](/guides/how-to-find-water-line-in-yard/).
 
 ## Get the leak found first
 

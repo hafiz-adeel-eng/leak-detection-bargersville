@@ -250,5 +250,9 @@
  "/services/underground-water-leak-detection/": {
   "kw": "Underground water leak detection in Bargersville",
   "base": "underground-water-leak-detection"
+ },
+ "/guides/how-to-find-water-line-in-yard/": {
+  "kw": "How to find your water line in the yard",
+  "base": "underground-water-leak-detection"
  }
 }
