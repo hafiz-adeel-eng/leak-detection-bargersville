@@ -95,7 +95,7 @@ A [thermal imaging inspection](/services/thermal-imaging-inspection/) is also us
 
 ## Shower pan leaks in Johnson County homes
 
-Two kinds of showers dominate here. Homes built in the 1990s and 2000s in Greenwood, Center Grove and Whiteland often have tiled showers over a mortar bed and liner, and the liner or the drain clamp is where they fail. Older bathrooms in Franklin and Greenwood may have a tub or a one-piece fiberglass unit, where the drain gasket is the weak spot.
+Two kinds of showers dominate here. Homes built in the 1990s and 2000s in Greenwood, Center Grove and Whiteland often have tiled showers over a mortar bed and liner, and the liner or the drain clamp is where they fail. Older bathrooms in Franklin and Greenwood may have a tub or a one-piece fiberglass unit, where the drain gasket is the weak spot. For those, see [water leaking from under the bathtub](/guides/water-leaking-from-under-bathtub/), which covers the overflow and drain shoe tests.
 
 In two-story homes, a pan leak usually shows up as a stain on the ceiling below; in slab homes, it shows up as loose tile or grout darkening next to the shower, or damp carpet in the next room. A flood test with the drain plugged separates a pan leak from a supply or valve leak.
 

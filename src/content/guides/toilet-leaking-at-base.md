@@ -78,7 +78,7 @@ If you can't see how far the water went, [hidden water leak detection](/services
 
 ## When the leak isn't the toilet
 
-If the floor near the toilet stays wet after you've replaced the wax ring, look at the neighbors: a **shower pan or tub drain** often leaks toward the toilet, and water from a leaking shower can show up at the toilet base. See [shower pan leak](/guides/shower-pan-leak/). A supply line leak inside the wall behind the toilet can also run down to the floor.
+If the floor near the toilet stays wet after you've replaced the wax ring, look at the neighbors: a **shower pan or tub drain** often leaks toward the toilet, and water from a leaking shower can show up at the toilet base. See [shower pan leak](/guides/shower-pan-leak/) or [water leaking from under the bathtub](/guides/water-leaking-from-under-bathtub/). A supply line leak inside the wall behind the toilet can also run down to the floor.
 
 And if the toilet makes a running sound or the tank refills by itself, that's a different leak, inside the tank, that wastes water down the drain. See [hear water running when nothing is on](/guides/water-running-sound-in-pipes/).
 

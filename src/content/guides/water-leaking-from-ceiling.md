@@ -39,7 +39,7 @@ Water coming through a ceiling is one of the most alarming leaks, and one of the
 | What you notice | Likely source |
 |---|---|
 | Appears during or after rain, or when snow melts | Roof, flashing, a skylight, or an ice dam |
-| Drips only when a shower, tub, toilet or sink above is used | A **drain**, shower pan, tub overflow, wax ring or failed caulk and grout |
+| Drips only when a shower, tub, toilet or sink above is used | A **drain**, shower pan, [tub overflow or drain](/guides/water-leaking-from-under-bathtub/), wax ring or failed caulk and grout |
 | Drips all the time, rain or not, fixtures off | A **pressurized supply line** in the ceiling or floor above |
 | Drips in hot, humid weather when the AC runs | **Condensation** from an attic air handler, a clogged condensate line or an uninsulated duct |
 | Appears after the washing machine runs | Washer supply hoses, drain hose or the washer box in the wall |

@@ -254,5 +254,9 @@
  "/guides/how-to-find-water-line-in-yard/": {
   "kw": "How to find your water line in the yard",
   "base": "underground-water-leak-detection"
+ },
+ "/guides/water-leaking-from-under-bathtub/": {
+  "kw": "Water leaking from under bathtub",
+  "base": "thermal-imaging-inspection"
  }
 }
